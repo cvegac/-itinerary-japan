@@ -2396,7 +2396,7 @@
     "label": "Vuelta a Tokio: ginkgos de Gaien, Harajuku, atardecer gratis en Shinjuku y Shibuya de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Verificado el 29 nov (horario JR de dic 2026): local de Izukyu Kawana 10:40 → Ito 10:54; Odoriko 2 Ito 11:08 → Tokio 12:48; Yamanote 12:54 → Nippori 13:06. El viaje (¥2,789) va todo con la Suica; en la máquina de JR de Ito comprás solo el boleto de expreso con asiento (特急券, ¥1,580). Más barato: local de las 10:03 a Atami y Ueno-Tokio Line de las 11:04 (sale vacío desde Atami) → Nippori 13:05, ¥2,789 todo con Suica y sin reservar nada. Más rápido: 10:40 a Atami y Kodama 810 de las 11:32 → Nippori 12:46 (¥4,460). El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»)",
+    "notes": "Todo en tren local y con la Suica, sin comprar boletos (¥2,789, verificado el 29 nov con el horario JR de dic 2026): Kawana 8:41 → Ito 8:49; JR Ito Line 8:52 → Atami 9:19 (arranca en Ito); Ueno-Tokio Line 9:26 → Ueno 11:14 (arranca en Atami: vas sentado); Joban rápido 11:22 → Nippori 11:24. El cambio en Ito es de 3 min: bajá rápido. Si lo perdés, el local de Kawana de las 9:23 engancha en Atami con la Ueno-Tokio Line de las 10:01 → Nippori 12:05. El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»)",
     "weekday": "Lun",
     "food": "Ramen en Shibuya (Ichiran o Afuri)",
     "transport": [
@@ -2406,29 +2406,40 @@
         "from": "Kawana",
         "to": "Ito",
         "duration": "~8min",
-        "cost": { "amount": 300, "currency": "JPY", "approx": true },
+        "cost": { "amount": 369, "currency": "JPY" },
         "pay": ["suica"],
-        "note": "Sale 10:40, llega 10:54"
+        "note": "Sale 8:41, llega 8:49"
       },
       {
         "mode": "tren",
-        "line": "Expreso limitado Odoriko 2",
+        "line": "JR Ito Line (arranca en Ito)",
         "from": "Ito",
-        "to": "Tokio",
-        "duration": "~1h45",
-        "cost": { "amount": 3900, "currency": "JPY", "approx": true },
-        "pay": ["suica", "boleto"],
-        "note": "Sale 11:08, llega 12:48. ~¥2,320 del viaje con la Suica más el boleto de expreso con asiento (¥1,580), que se compra en la máquina de JR de Ito"
+        "to": "Atami",
+        "duration": "~27min",
+        "cost": { "amount": 330, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "note": "Sale 8:52: el cambio es de 3 min"
       },
       {
         "mode": "tren",
-        "line": "JR Yamanote o Keihin-Tohoku",
-        "from": "Tokio",
-        "to": "Nippori",
-        "duration": "~10min",
-        "cost": { "amount": 170, "currency": "JPY", "approx": true },
+        "line": "JR Ueno-Tokio Line (arranca en Atami)",
+        "from": "Atami",
+        "to": "Ueno",
+        "via": ["Tokio"],
+        "duration": "~1h48",
+        "cost": { "amount": 1940, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Después ~5 min a pie"
+        "note": "Sale 9:26, llega 11:14"
+      },
+      {
+        "mode": "tren",
+        "line": "JR Joban rápido",
+        "from": "Ueno",
+        "to": "Nippori",
+        "duration": "~2min",
+        "cost": { "amount": 150, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "note": "Sale 11:22, llega 11:24. Después ~5 min a pie"
       },
       {
         "mode": "metro",
@@ -2500,7 +2511,7 @@
       { "name": "Cruce de Shibuya", "coords": [35.6595, 139.7005], "icon": "🚦" },
       { "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)", "coords": [35.66193, 139.69875], "hours": "11:00–21:00", "icon": "🎮" }
     ],
-    "budget": "$122",
+    "budget": "$112",
     "isTransit": false,
     "activitiesDay": [
       "Avenida de ginkgos amarillos de Jingu Gaien (Icho Namiki)",
@@ -2512,7 +2523,7 @@
     "activitiesNight": ["Cruce de Shibuya y Center Gai", "Nintendo Tokyo y Pokémon Center en Parco", "Check-in en Nippori (hasta las 00:00)"],
     "keepOrder": true,
     "keepOrderReason": "el orden va con el atardecer en el mirador del Gobierno Metropolitano (16:28)",
-    "morning": { "wake": "9:15", "leave": "10:20", "why": "Odoriko de 10:40 → Nippori 13:06; valija a los lockers y a Gaien" }
+    "morning": { "wake": "7:30", "leave": "8:20", "why": "Local de las 8:41 → Nippori 11:24; valija a los lockers y a Gaien" }
   },
   {
     "date": "2026-12-01",
