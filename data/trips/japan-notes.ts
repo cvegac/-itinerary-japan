@@ -225,6 +225,7 @@ export const NOTES: TripNotes = {
         "Vuelta: Asiana OZ101 NRT 5 dic 13:20 → Seúl (ICN) 15:55 · escala 7 h 10",
         "KLM KL856 ICN 5 dic 23:05 → AMS 6 dic 5:20 · escala 4 h",
         "KLM KL741 AMS 6 dic 9:20 → BOG 14:30",
+        "La vuelta es una sola reserva con un solo billete de KLM: la maleta se despacha en Narita directo a Bogotá y en Seúl no hay que recogerla (pedí que la etiqueta diga BOG). Incluye 1 maleta facturada de 23 kg",
       ],
     },
     {
