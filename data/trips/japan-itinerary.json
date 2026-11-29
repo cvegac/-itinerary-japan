@@ -2416,9 +2416,9 @@
         "from": "Ito",
         "to": "Tokio",
         "duration": "~1h45",
-        "cost": { "amount": 1580, "currency": "JPY" },
+        "cost": { "amount": 3900, "currency": "JPY", "approx": true },
         "pay": ["suica", "boleto"],
-        "note": "Sale 11:08, llega 12:48. El viaje lo pagás con la Suica; el boleto de expreso con asiento (¥1,580) se compra en la máquina de JR de Ito"
+        "note": "Sale 11:08, llega 12:48. ~¥2,320 del viaje con la Suica más el boleto de expreso con asiento (¥1,580), que se compra en la máquina de JR de Ito"
       },
       {
         "mode": "tren",
@@ -2500,7 +2500,7 @@
       { "name": "Cruce de Shibuya", "coords": [35.6595, 139.7005], "icon": "🚦" },
       { "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)", "coords": [35.66193, 139.69875], "hours": "11:00–21:00", "icon": "🎮" }
     ],
-    "budget": "$123",
+    "budget": "$122",
     "isTransit": false,
     "activitiesDay": [
       "Avenida de ginkgos amarillos de Jingu Gaien (Icho Namiki)",
