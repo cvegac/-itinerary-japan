@@ -356,7 +356,7 @@ export const NOTES: TripNotes = {
             "Uniqlo, GU, Workman y mont-bell tienen el mismo precio en todo Japón: no hay un lugar más barato donde esperar",
             "3 nov, Okachimachi: ropa para Nikko, Misen y el Kumano Kodo. Ojo con el peso: el 4 nov Spring Japan te deja 7 kg en cabina y 10 kg facturados",
             "El abrigo para los Alpes (Takayama, desde el 18 nov) lo podés comprar en Kioto del 14 al 17 (hay Uniqlo en la estación): así no lo cargás en el vuelo de Spring Japan",
-            "La valija para la vuelta, el 2 dic de noche en GINZA KAREN Asakusa (hasta las 22:00), después de Ameyoko. Si no tienen, el 4 dic en la calle Kappabashi o en Don Quijote de Asakusa",
+            "La valija para la vuelta, el 2 dic a la tarde a la pasada por HARAJUKU OUTLET MALL (de Shinjuku Gyoen a Nippori). Plan B: esa noche GINZA KAREN Asakusa (hasta las 22:00), o el 4 dic en la calle Kappabashi",
             "La ropa que vas a usar en el viaje no tiene devolución del impuesto: está explicado en \"Compras sin impuesto\"",
           ],
         },

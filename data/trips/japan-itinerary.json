@@ -2396,7 +2396,7 @@
     "label": "Vuelta a Tokio: ginkgos de Gaien, Harajuku, atardecer gratis en Shinjuku y Shibuya de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Lo que queda de hoy, en orden: 1) Shinjuku a pie (~1 h): Omoide Yokochō (salida oeste), el gato 3D (salida este), Godzilla, la Kabukichō Tower y Golden Gai. 2) Cena en Shin-Okubo, el barrio coreano, ~10 min a pie al norte de Kabukichō. 3) Yamanote de Shin-Okubo a Shibuya (~12 min): el cruce, Miyashita Park y Parco (cierra 21:00). El cruce se ve gratis desde arriba en el pasillo de Shibuya Mark City, en el 2.º piso, camino a la línea Inokashira: ventanales justo encima. 4) Yamanote de Shibuya a Nippori (~30 min): la mochila del locker y el check-in (hasta las 00:00). La valija pasó al 2 dic de noche, en Asakusa. Guardá los tickets y la ropa sin usar para el tax-free en Narita",
+    "notes": "Lo que queda de hoy, en orden: 1) Shinjuku a pie (~1 h): Omoide Yokochō (salida oeste), el gato 3D (salida este), Godzilla, la Kabukichō Tower y Golden Gai. 2) Cena en Shin-Okubo, el barrio coreano, ~10 min a pie al norte de Kabukichō. 3) Yamanote de Shin-Okubo a Shibuya (~12 min): el cruce, Miyashita Park y Parco (cierra 21:00). El cruce se ve gratis desde arriba en el pasillo de Shibuya Mark City, en el 2.º piso, camino a la línea Inokashira: ventanales justo encima. 4) Yamanote de Shibuya a Nippori (~30 min): la mochila del locker y el check-in (hasta las 00:00). La valija pasó al 2 dic a la tarde, a la pasada por Harajuku. Guardá los tickets y la ropa sin usar para el tax-free en Narita",
     "weekday": "Lun",
     "food": "Ramen en Shibuya (Ichiran o Afuri)",
     "transport": [
@@ -2777,7 +2777,7 @@
     "label": "Meiji Jingū, Shinjuku Gyoen, atardecer en Yanaka y Rikugien iluminado",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Se sacó el día de Hard Off en Chiba: en Hard Off y Book Off hay poco junk y precios de turista. La segunda mano local va mañana a la mañana, antes del Chichibu Yomatsuri. Meiji Jingū temprano, cuando está tranquilo, y Shinjuku Gyoen desde las 9:00 (cierra los lunes, hoy abre). A la tarde, de vuelta a Nippori para la calle Yanaka Ginza y el atardecer en la escalera Yūyake Dandan (16:28). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). Entre las 17:00 y las 18:00 cierran el jardín, así que no vayas antes. La valija va hoy (el 30 no dio el tiempo): GINZA KAREN Asakusa (enfrente de la salida 6 de la estación Asakusa, todos los días 10:00–22:00): de Ueno son 5 min en la Ginza Line, llegá antes de las 21:30. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), 75–90 L, ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija. De Nippori a Yanaka Ginza, entrá caminando por el cementerio de Yanaka (avenida de árboles otoñales, muchos gatos). Antes de Ameyoko, el templo Benten-dō en el estanque Shinobazu de Ueno, de noche",
+    "notes": "Se sacó el día de Hard Off en Chiba: en Hard Off y Book Off hay poco junk y precios de turista. La segunda mano local va mañana a la mañana, antes del Chichibu Yomatsuri. Meiji Jingū temprano, cuando está tranquilo, y Shinjuku Gyoen desde las 9:00 (cierra los lunes, hoy abre). A la tarde, de vuelta a Nippori para la calle Yanaka Ginza y el atardecer en la escalera Yūyake Dandan (16:28). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). Entre las 17:00 y las 18:00 cierran el jardín, así que no vayas antes. La valija, a la pasada: salí de Shinjuku Gyoen ~15:00, una parada de Yamanote a Harajuku y HARAJUKU OUTLET MALL (a 2 min de la estación, 10:00–21:00); de ahí Yamanote directo a Nippori, la dejás en el alojamiento y vas a Yanaka para el atardecer. Plan B: GINZA KAREN Asakusa (enfrente de la salida 6 de la estación Asakusa, hasta las 22:00), a 5 min de Ueno en la Ginza Line. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), 75–90 L, ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija. De Nippori a Yanaka Ginza, entrá caminando por el cementerio de Yanaka (avenida de árboles otoñales, muchos gatos). Antes de Ameyoko, el templo Benten-dō en el estanque Shinobazu de Ueno, de noche",
     "weekday": "Mié",
     "food": "Almuerzo en Shinjuku; izakaya en Ueno a la noche",
     "transport": [
@@ -2805,11 +2805,21 @@
         "mode": "tren",
         "line": "JR Yamanote",
         "from": "Shinjuku",
+        "to": "Harajuku",
+        "duration": "~4min",
+        "cost": { "amount": 150, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "note": "Salí de Shinjuku Gyoen ~15:00: la valija en HARAJUKU OUTLET MALL, a 2 min de la estación"
+      },
+      {
+        "mode": "tren",
+        "line": "JR Yamanote",
+        "from": "Harajuku",
         "to": "Nippori",
-        "duration": "~25min",
+        "duration": "~30min",
         "cost": { "amount": 210, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Volvé ~15:30 para Yanaka Ginza y el atardecer (16:28)"
+        "note": "Dejá la valija en el alojamiento y salí a Yanaka para el atardecer (16:28)"
       },
       {
         "mode": "tren",
@@ -2832,26 +2842,14 @@
         "note": "Para Ameyoko y el izakaya de Ueno"
       },
       {
-        "mode": "metro",
-        "line": "Metro Ginza Line",
+        "mode": "tren",
+        "line": "JR Yamanote",
         "from": "Ueno",
-        "to": "Asakusa",
-        "duration": "~5min",
-        "cost": { "amount": 180, "currency": "JPY", "approx": true },
-        "pay": ["suica"],
-        "note": "GINZA KAREN está enfrente de la salida 6; cierra a las 22:00"
-      },
-      {
-        "mode": "metro",
-        "line": "Metro Ginza Line + JR Yamanote (cambio en Ueno)",
-        "from": "Asakusa",
         "to": "Nippori",
-        "via": ["Ueno"],
-        "duration": "~20min",
-        "cost": { "amount": 330, "currency": "JPY", "approx": true },
+        "duration": "~5min",
+        "cost": { "amount": 150, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "vuelta": true,
-        "note": "Con la valija nueva"
+        "note": "Después del izakaya, de vuelta al alojamiento"
       }
     ],
     "accommodation": "Minpaku de Negishi, junto a Nippori (habitación triple, baño privado)",
@@ -2874,6 +2872,13 @@
         "coords": [35.68507, 139.70955],
         "hours": "9:00–16:30 (entrada hasta 16:00) · lunes cerrado",
         "about": "Antiguo jardín imperial con tres estilos (japonés, inglés y francés); a principios de diciembre tiene arces rojos y ginkgos amarillos"
+      },
+      {
+        "name": "HARAJUKU OUTLET MALL: la valija de 23 kg",
+        "coords": [35.67067, 139.70572],
+        "icon": "🧳",
+        "hours": "Todos los días 10:00–21:00",
+        "about": "Tienda a 2 min de la estación Harajuku donde comprás la valija de 23 kg, a la pasada, y te la llevás directo al alojamiento"
       },
       {
         "name": "Cementerio de Yanaka (avenida de árboles y gatos)",
@@ -2906,21 +2911,15 @@
         "name": "Ameyoko",
         "coords": [35.71002, 139.77454],
         "about": "Calle-mercado bajo las vías entre Ueno y Okachimachi: ropa, dulces y frutas baratas. Nació como mercado negro de posguerra"
-      },
-      {
-        "name": "GINZA KAREN Asakusa: la valija de 23 kg",
-        "coords": [35.71172, 139.79758],
-        "icon": "🧳",
-        "hours": "Todos los días 10:00–22:00",
-        "about": "Tienda tax-free enfrente de la salida 6 de Asakusa: acá comprás la valija de 23 kg para la vuelta"
       }
     ],
-    "budget": "$108",
+    "budget": "$107",
     "isTransit": false,
     "activitiesDay": [
       "Santuario Meiji Jingū y su bosque",
       { "text": "Jardín Shinjuku Gyoen", "price": { "amount": 500, "currency": "JPY", "approx": true } },
       "Almuerzo en Shinjuku",
+      "Valija de 23 kg en HARAJUKU OUTLET MALL, a la pasada (~15:00)",
       "Cementerio de Yanaka caminando",
       "Calle Yanaka Ginza y sus tienditas"
     ],
@@ -2929,7 +2928,6 @@
       { "text": "Rikugien iluminado: arces de noche", "price": { "amount": 1200, "currency": "JPY" } },
       "Benten-dō del estanque Shinobazu",
       "Ameyoko: puestos y ropa outdoor (mont-bell, Art Sports)",
-      "Valija de 23 kg en GINZA KAREN Asakusa (hasta las 22:00)",
       "Izakaya en Ueno"
     ],
     "keepOrder": true,
