@@ -2396,7 +2396,7 @@
     "label": "Vuelta a Tokio: ginkgos de Gaien, Harajuku, atardecer gratis en Shinjuku y Shibuya de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Todo en tren local y con la Suica, sin comprar boletos (¥2,789, verificado el 29 nov con el horario JR de dic 2026): Kawana 8:41 → Ito 8:49; JR Ito Line 8:52 → Atami 9:19 (arranca en Ito); Ueno-Tokio Line 9:26 → Ueno 11:14 (arranca en Atami: vas sentado); Joban rápido 11:22 → Nippori 11:24. El cambio en Ito es de 3 min: bajá rápido. Si lo perdés, el local de Kawana de las 9:23 engancha en Atami con la Ueno-Tokio Line de las 10:01 → Nippori 12:05. El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»)",
+    "notes": "Todo en tren local y con la Suica, sin comprar boletos (¥2,789, verificado el 29 nov con el horario JR de dic 2026): Kawana 8:41 → Ito 8:49; JR Ito Line 8:52 → Atami 9:19 (arranca en Ito); Ueno-Tokio Line 9:26 → Ueno 11:14 (arranca en Atami: vas sentado); Joban rápido 11:22 → Nippori 11:24. El cambio en Ito es de 3 min: bajá rápido. Si lo perdés, el local de Kawana de las 9:23 engancha en Atami con la Ueno-Tokio Line de las 10:01 → Nippori 12:05. El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»). Orden de la tarde y la noche: después del atardecer, Shinjuku a pie (~1 h): Omoide Yokochō al lado de la salida oeste, el gato 3D de la salida este, Godzilla y la Kabukichō Tower, y los callejones de Golden Gai solo para mirarlos. Después Shibuya (cruce, Miyashita Park y Parco, que cierra a las 21:00) y, antes de las 21:00, una parada de Yamanote a Harajuku para la valija en HARAJUKU OUTLET MALL (1-7-3 Jingumae, a 2 min de la estación); de ahí directo a Nippori a buscar la mochila del locker",
     "weekday": "Lun",
     "food": "Ramen en Shibuya (Ichiran o Afuri)",
     "transport": [
@@ -2476,12 +2476,22 @@
         "mode": "tren",
         "line": "JR Yamanote",
         "from": "Shibuya",
+        "to": "Harajuku",
+        "duration": "~2min",
+        "cost": { "amount": 150, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "note": "Para la valija: HARAJUKU OUTLET MALL cierra a las 21:00"
+      },
+      {
+        "mode": "tren",
+        "line": "JR Yamanote",
+        "from": "Harajuku",
         "to": "Nippori",
         "duration": "~30min",
         "cost": { "amount": 210, "currency": "JPY", "approx": true },
         "pay": ["suica"],
         "vuelta": true,
-        "note": "Volvé antes de las 00:00 para el check-in"
+        "note": "Con la valija nueva; sacá la mochila del locker y check-in antes de las 00:00"
       }
     ],
     "accommodation": "Minpaku de Negishi, junto a Nippori (habitación triple, baño privado)",
@@ -2494,24 +2504,32 @@
     "checkOut": "hasta 10:00",
     "pois": [
       { "name": "Avenida de ginkgos de Jingu Gaien (entrada por Aoyama-dori)", "coords": [35.67131, 139.72064] },
-      { "name": "Calle Takeshita (Harajuku)", "coords": [35.67116, 139.70496], "hours": "Tiendas ~11:00–20:00" },
       { "name": "Cat Street (Omotesando): ropa de diseño y vintage", "coords": [35.6655, 139.7045], "icon": "👕", "hours": "Tiendas ~11:00–20:00" },
+      { "name": "Placa del puente Onden (Cat Street, sobre el río enterrado)", "coords": [35.66654, 139.70603], "icon": "🌉" },
       {
         "name": "Kiddy Land Harajuku: miniaturas y blind boxes",
         "coords": [35.66847, 139.70584],
         "icon": "🧸",
         "hours": "~11:00–20:00 (confirmá: algunas guías dicen hasta las 21:00)"
       },
+      { "name": "Calle Takeshita (Harajuku)", "coords": [35.67116, 139.70496], "hours": "Tiendas ~11:00–20:00" },
       {
         "name": "Mirador gratis del Gobierno Metropolitano (Shinjuku, piso 45)",
         "coords": [35.68963, 139.69209],
         "icon": "🌇",
         "hours": "Gratis, sin reserva · Sur 9:30–22:00 (entrada hasta 21:30) · Norte hasta 17:30 · atardecer 16:28"
       },
+      { "name": "Omoide Yokochō (callejón de los recuerdos)", "coords": [35.6927, 139.69958], "icon": "🏮" },
+      { "name": "Gato 3D gigante de Cross Shinjuku Vision", "coords": [35.69269, 139.70083], "icon": "🐈" },
+      { "name": "Cabeza de Godzilla (Hotel Gracery, Kabukichō)", "coords": [35.69505, 139.70191], "icon": "🦖" },
+      { "name": "Tokyu Kabukichō Tower", "coords": [35.69575, 139.70059], "icon": "🏙️" },
+      { "name": "Shinjuku Golden Gai (callejones)", "coords": [35.69411, 139.70476], "icon": "🏮" },
       { "name": "Cruce de Shibuya", "coords": [35.6595, 139.7005], "icon": "🚦" },
-      { "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)", "coords": [35.66193, 139.69875], "hours": "11:00–21:00", "icon": "🎮" }
+      { "name": "Miyashita Park (parque en la azotea)", "coords": [35.66179, 139.70185], "icon": "🌳" },
+      { "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)", "coords": [35.66193, 139.69875], "hours": "11:00–21:00", "icon": "🎮" },
+      { "name": "HARAJUKU OUTLET MALL: la valija de 23 kg", "coords": [35.67067, 139.70572], "icon": "🧳", "hours": "Todos los días 10:00–21:00" }
     ],
-    "budget": "$112",
+    "budget": "$113",
     "isTransit": false,
     "activitiesDay": [
       "Avenida de ginkgos amarillos de Jingu Gaien (Icho Namiki)",
@@ -2520,7 +2538,14 @@
       "Kiddy Land: miniaturas a escala y cajitas sorpresa",
       "Atardecer gratis en el mirador del Gobierno Metropolitano (Shinjuku)"
     ],
-    "activitiesNight": ["Cruce de Shibuya y Center Gai", "Nintendo Tokyo y Pokémon Center en Parco", "Check-in en Nippori (hasta las 00:00)"],
+    "activitiesNight": [
+      "Shinjuku de noche: Omoide Yokochō, el gato 3D, Godzilla, Kabukichō Tower y Golden Gai",
+      "Cruce de Shibuya y Center Gai",
+      "Nintendo Tokyo y Pokémon Center en Parco",
+      "Miyashita Park",
+      "Valija de 23 kg en HARAJUKU OUTLET MALL (hasta las 21:00)",
+      "Check-in en Nippori (hasta las 00:00)"
+    ],
     "keepOrder": true,
     "keepOrderReason": "el orden va con el atardecer en el mirador del Gobierno Metropolitano (16:28)",
     "morning": { "wake": "7:30", "leave": "8:20", "why": "Local de las 8:41 → Nippori 11:24; valija a los lockers y a Gaien" }
@@ -2530,7 +2555,7 @@
     "label": "Tsukiji, Ginza, teamLab y Odaiba de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va con reserva y precio dinámico (desde ¥3,600): sacá la franja de ~14:30. Desde teamLab, la Yurikamome a Daiba llega para el atardecer (16:28). Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día)",
+    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va con reserva y precio dinámico (desde ¥3,600): sacá la franja de ~14:30. Desde teamLab, la Yurikamome a Daiba llega para el atardecer (16:28). Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día). De tu lista de Google Maps: Nissan Crossing en la esquina de Ginza 4-chome (gratis), almuerzo en Toyosu Senkyaku Banrai (a ~10 min a pie de teamLab), la calle retro de Daiba 1-chome y la Estatua de la Libertad antes del atardecer, y Hibiya Okuroji de camino a las izakayas de Yūrakuchō",
     "weekday": "Mar",
     "food": "Sushi de desayuno en Tsukiji; yakitori y cerveza bajo las vías en Yūrakuchō",
     "transport": [
@@ -2606,14 +2631,19 @@
       { "name": "Jardín Hama-rikyū (casa de té junto al mar)", "coords": [35.66018, 139.76382], "hours": "9:00–17:00 · ¥300" },
       { "name": "Tienda Uniqlo Ginza (la insignia, 12 pisos)", "coords": [35.6702, 139.76343], "hours": "11:00–21:00" },
       { "name": "Papelería Itoya (Ginza)", "coords": [35.67296, 139.76743], "hours": "10:00–20:00" },
+      { "name": "Nissan Crossing (Ginza: autos y concept cars, gratis)", "coords": [35.67089, 139.76503], "icon": "🚗" },
+      { "name": "Toyosu Senkyaku Banrai (patio de comidas estilo Edo)", "coords": [35.64573, 139.78364], "icon": "🍱" },
       {
         "name": "teamLab Planets (Toyosu)",
         "coords": [35.64938, 139.78973],
         "icon": "🌌",
         "hours": "Con reserva (franja ~14:30). Caminás descalzo: llevá ropa que se pueda arremangar"
       },
+      { "name": "Daiba 1-chome: calle retro de la era Shōwa (DECKS)", "coords": [35.62921, 139.77591], "icon": "🕹️" },
+      { "name": "Estatua de la Libertad de Odaiba", "coords": [35.62787, 139.77183], "icon": "🗽" },
       { "name": "Parque Odaiba Kaihin: Rainbow Bridge al atardecer", "coords": [35.63108, 139.77735], "hours": "Atardecer 16:28" },
       { "name": "Gundam Unicorn de tamaño real (DiverCity)", "coords": [35.62444, 139.77549], "icon": "🤖", "hours": "De noche se ilumina" },
+      { "name": "Hibiya Okuroji (tiendas bajo las vías)", "coords": [35.67058, 139.75936], "icon": "🧱" },
       { "name": "Yūrakuchō Sanchoku Yokocho (izakayas bajo las vías)", "coords": [35.67213, 139.76033], "icon": "🏮", "night": true }
     ],
     "budget": "$129",
@@ -2622,9 +2652,17 @@
       "Desayuno de sushi y tamagoyaki en Tsukiji",
       { "text": "Jardín Hama-rikyū y té matcha en la casa de té", "price": { "amount": 1100, "currency": "JPY", "approx": true } },
       "Ropa en Ginza: Uniqlo (12 pisos), GU y Muji; papelería Itoya",
+      "Nissan Crossing en Ginza",
+      "Almuerzo en Toyosu Senkyaku Banrai",
       { "text": "teamLab Planets (con reserva)", "price": { "amount": 3600, "currency": "JPY", "approx": true } }
     ],
-    "activitiesNight": ["Atardecer con el Rainbow Bridge en Odaiba", "Gundam Unicorn iluminado", "Cena en las izakayas bajo las vías de Yūrakuchō"],
+    "activitiesNight": [
+      "Daiba 1-chome (calle retro) y la Estatua de la Libertad",
+      "Atardecer con el Rainbow Bridge en Odaiba",
+      "Gundam Unicorn iluminado",
+      "Hibiya Okuroji",
+      "Cena en las izakayas bajo las vías de Yūrakuchō"
+    ],
     "morning": { "wake": "6:30", "leave": "7:15", "why": "Tsukiji es de mañana; Hama-rikyū abre a las 9:00" },
     "keepOrder": true,
     "keepOrderReason": "va con los horarios: Tsukiji de mañana, teamLab con reserva, Odaiba al atardecer"
@@ -2634,7 +2672,7 @@
     "label": "Meiji Jingū, Shinjuku Gyoen, atardecer en Yanaka y Rikugien iluminado",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Se sacó el día de Hard Off en Chiba: en Hard Off y Book Off hay poco junk y precios de turista. La segunda mano local va mañana a la mañana, antes del Chichibu Yomatsuri. Meiji Jingū temprano, cuando está tranquilo, y Shinjuku Gyoen desde las 9:00 (cierra los lunes, hoy abre). A la tarde, de vuelta a Nippori para la calle Yanaka Ginza y el atardecer en la escalera Yūyake Dandan (16:28). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). Entre las 17:00 y las 18:00 cierran el jardín, así que no vayas antes. Valija de 23 kg para la vuelta en GINZA KAREN Asakusa (enfrente de la salida 6 de la estación Asakusa, todos los días 10:00–22:00): de Ueno son 5 min en la Ginza Line, llegá antes de las 21:30. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), 75–90 L, ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija",
+    "notes": "Se sacó el día de Hard Off en Chiba: en Hard Off y Book Off hay poco junk y precios de turista. La segunda mano local va mañana a la mañana, antes del Chichibu Yomatsuri. Meiji Jingū temprano, cuando está tranquilo, y Shinjuku Gyoen desde las 9:00 (cierra los lunes, hoy abre). A la tarde, de vuelta a Nippori para la calle Yanaka Ginza y el atardecer en la escalera Yūyake Dandan (16:28). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). Entre las 17:00 y las 18:00 cierran el jardín, así que no vayas antes. Plan B, si el 30 no compraste la valija en Harajuku: GINZA KAREN Asakusa (enfrente de la salida 6 de la estación Asakusa, todos los días 10:00–22:00): de Ueno son 5 min en la Ginza Line, llegá antes de las 21:30. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), 75–90 L, ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija. De Nippori a Yanaka Ginza, entrá caminando por el cementerio de Yanaka (avenida de árboles otoñales, muchos gatos). Antes de Ameyoko, el templo Benten-dō en el estanque Shinobazu de Ueno, de noche",
     "weekday": "Mié",
     "food": "Almuerzo en Shinjuku; izakaya en Ueno a la noche",
     "transport": [
@@ -2722,6 +2760,7 @@
     "pois": [
       { "name": "Santuario Meiji Jingū (bosque y torii gigante)", "coords": [35.67484, 139.69963], "hours": "Abre al amanecer · gratis" },
       { "name": "Jardín Shinjuku Gyoen (arces y ginkgos)", "coords": [35.68507, 139.70955], "hours": "9:00–16:30 (entrada hasta 16:00) · lunes cerrado" },
+      { "name": "Cementerio de Yanaka (avenida de árboles y gatos)", "coords": [35.72475, 139.77084], "icon": "🍂" },
       {
         "name": "Escalera Yūyake Dandan y calle Yanaka Ginza",
         "coords": [35.72765, 139.76717],
@@ -2735,8 +2774,9 @@
         "night": true,
         "byTransit": true
       },
+      { "name": "Templo Benten-dō del estanque Shinobazu (Ueno)", "coords": [35.71214, 139.7711], "icon": "⛩️" },
       { "name": "Ameyoko", "coords": [35.71002, 139.77454] },
-      { "name": "GINZA KAREN Asakusa: la valija de 23 kg", "coords": [35.71172, 139.79758], "icon": "🧳", "hours": "Todos los días 10:00–22:00" }
+      { "name": "GINZA KAREN Asakusa: plan B para la valija", "coords": [35.71172, 139.79758], "icon": "🧳", "hours": "Todos los días 10:00–22:00" }
     ],
     "budget": "$108",
     "isTransit": false,
@@ -2744,13 +2784,15 @@
       "Santuario Meiji Jingū y su bosque",
       { "text": "Jardín Shinjuku Gyoen", "price": { "amount": 500, "currency": "JPY", "approx": true } },
       "Almuerzo en Shinjuku",
+      "Cementerio de Yanaka caminando",
       "Calle Yanaka Ginza y sus tienditas"
     ],
     "activitiesNight": [
       "Atardecer en la escalera Yūyake Dandan",
       { "text": "Rikugien iluminado: arces de noche", "price": { "amount": 1200, "currency": "JPY" } },
+      "Benten-dō del estanque Shinobazu",
       "Ameyoko: puestos y ropa outdoor (mont-bell, Art Sports)",
-      "Valija de 23 kg en GINZA KAREN Asakusa (hasta las 22:00)",
+      "Plan B: valija en GINZA KAREN Asakusa, si no la compraste el 30 (hasta las 22:00)",
       "Izakaya en Ueno"
     ],
     "keepOrder": true,
