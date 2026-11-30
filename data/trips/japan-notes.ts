@@ -4,9 +4,16 @@ import type { TripNotes } from "@/types/Trip";
 export const NOTES: TripNotes = {
   tasks: [
     {
+      id: "laview-chichibu",
+      text: "Comprar el Laview a Chichibu del 3 dic: ida むさし23号 y vuelta むさし64号",
+      detail:
+        "Para los fuegos del Chichibu Yomatsuri. Todos los asientos son reservados y se agotan: en Smooz (la web de Seibu) o en una máquina de Seibu. Ida Ikebukuro 16:00 → Seibu-Chichibu 17:31; vuelta 22:24 → Ikebukuro 23:44 (el último). Expreso ¥900 por tramo; el boleto (¥800) va con la Suica",
+      date: "2026-11-30",
+    },
+    {
       id: "reserva-teamlab",
-      text: "Reservar teamLab Planets para el 1 dic (franja ~14:30)",
-      detail: "Precio dinámico, desde ~¥3,600. Conviene sacarla 1–2 semanas antes",
+      text: "Reservar teamLab Planets para el 1 dic de noche (franja ~18:30)",
+      detail: "Precio dinámico, ~¥3,800 adulto. No se puede cancelar ni devolver. Última entrada 21:00; de noche se ilumina el Moss Garden",
       date: "2026-11-10",
     },
     {
