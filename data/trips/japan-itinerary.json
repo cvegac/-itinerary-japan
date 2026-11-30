@@ -2396,7 +2396,7 @@
     "label": "Vuelta a Tokio: ginkgos de Gaien, Harajuku, atardecer gratis en Shinjuku y Shibuya de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Todo en tren local y con la Suica, sin comprar boletos (¥2,789, verificado el 29 nov con el horario JR de dic 2026): Kawana 8:41 → Ito 8:49; JR Ito Line 8:52 → Atami 9:19 (arranca en Ito); Ueno-Tokio Line 9:26 → Ueno 11:14 (arranca en Atami: vas sentado); Joban rápido 11:22 → Nippori 11:24. El cambio en Ito es de 3 min: bajá rápido. Si lo perdés, el local de Kawana de las 9:23 engancha en Atami con la Ueno-Tokio Line de las 10:01 → Nippori 12:05. El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»). Orden de la tarde y la noche: después del atardecer, Shinjuku a pie (~1 h): Omoide Yokochō al lado de la salida oeste, el gato 3D de la salida este, Godzilla y la Kabukichō Tower, y los callejones de Golden Gai solo para mirarlos. Después Shibuya (cruce, Miyashita Park y Parco, que cierra a las 21:00) y, antes de las 21:00, una parada de Yamanote a Harajuku para la valija en HARAJUKU OUTLET MALL (1-7-3 Jingumae, a 2 min de la estación); de ahí directo a Nippori a buscar la mochila del locker",
+    "notes": "Todo en tren local y con la Suica, sin comprar boletos (¥2,789, verificado el 29 nov con el horario JR de dic 2026): Kawana 8:41 → Ito 8:49; JR Ito Line 8:52 → Atami 9:19 (arranca en Ito); Ueno-Tokio Line 9:26 → Ueno 11:14 (arranca en Atami: vas sentado); Joban rápido 11:22 → Nippori 11:24. El cambio en Ito es de 3 min: bajá rápido. Si lo perdés, el local de Kawana de las 9:23 engancha en Atami con la Ueno-Tokio Line de las 10:01 → Nippori 12:05. El minpaku abre a las 16:00 y cierra el check-in a las 00:00: dejá la valija en los lockers de Nippori y hacé el check-in a la vuelta. Shibuya Sky quedó agotado para el atardecer: en su lugar, el mirador GRATIS del Gobierno Metropolitano de Tokio (piso 45, 202 m, sin reserva). Llegá ~15:45 porque hay 20–30 min de fila; el sol se pone a las 16:28 hacia el oeste, del lado del Fuji. Ese lunes abren los 2 miradores: el Norte hasta las 17:30 y el Sur hasta las 22:00 (última entrada 21:30). Después, Yamanote a Shibuya. Meiji Jingū cierra al atardecer: si querés entrar, hacelo antes de Takeshita, ~15:00. Kiddy Land, sobre Omotesando a 2 min del metro Meiji-jingumae, son varios pisos de juguetes: miniaturas a escala (Re-Ment) y cajitas sorpresa (blind box), ~¥600–900 cada una; ponete un tope. Ropa: Harajuku/Cat Street para marcas y vintage; en Shibuya Uniqlo, GU, Parco y Shibuya 109. Guardá los tickets y la ropa sin usar para el tax-free en Narita (ver el tema «Compras sin impuesto»). Orden de la tarde y la noche: después del atardecer, Shinjuku a pie (~1 h): Omoide Yokochō al lado de la salida oeste, el gato 3D de la salida este, Godzilla y la Kabukichō Tower, y los callejones de Golden Gai solo para mirarlos. Después Shibuya (cruce, Miyashita Park y Parco, que cierra a las 21:00) y, antes de las 21:00, una parada de Yamanote a Harajuku para la valija en HARAJUKU OUTLET MALL (1-7-3 Jingumae, a 2 min de la estación); de ahí directo a Nippori a buscar la mochila del locker. Ajuste de la tarde: si después de Gaien quedás por Minami-Aoyama (Roppongi-dōri), subí por Kottō-dōri al norte hasta el cruce de Omotesandō (~1 km, 12–15 min; el Museo Nezu cierra los lunes, no te desvíes). Después Omotesandō al oeste: Kiddy Land, a 2 min la placa del puente Onden donde Cat Street cruza Omotesandō, un tramo de Cat Street, Takeshita y la estación Harajuku. El cruce de Shibuya queda para la noche, que es cuando vale la pena",
     "weekday": "Lun",
     "food": "Ramen en Shibuya (Ichiran o Afuri)",
     "transport": [
@@ -2460,7 +2460,7 @@
         "duration": "~5min",
         "cost": { "amount": 150, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Salí de Harajuku ~15:20: de la salida oeste de Shinjuku al mirador son ~10 min a pie"
+        "note": "Salí de Harajuku a más tardar a las 15:55 para el atardecer de las 16:28: de la salida oeste de Shinjuku al mirador son ~10 min a pie"
       },
       {
         "mode": "tren",
@@ -2504,14 +2504,14 @@
     "checkOut": "hasta 10:00",
     "pois": [
       { "name": "Avenida de ginkgos de Jingu Gaien (entrada por Aoyama-dori)", "coords": [35.67131, 139.72064] },
-      { "name": "Cat Street (Omotesando): ropa de diseño y vintage", "coords": [35.6655, 139.7045], "icon": "👕", "hours": "Tiendas ~11:00–20:00" },
-      { "name": "Placa del puente Onden (Cat Street, sobre el río enterrado)", "coords": [35.66654, 139.70603], "icon": "🌉" },
       {
         "name": "Kiddy Land Harajuku: miniaturas y blind boxes",
         "coords": [35.66847, 139.70584],
         "icon": "🧸",
         "hours": "~11:00–20:00 (confirmá: algunas guías dicen hasta las 21:00)"
       },
+      { "name": "Placa del puente Onden (Cat Street, sobre el río enterrado)", "coords": [35.66654, 139.70603], "icon": "🌉" },
+      { "name": "Cat Street (Omotesando): ropa de diseño y vintage", "coords": [35.6655, 139.7045], "icon": "👕", "hours": "Tiendas ~11:00–20:00" },
       { "name": "Calle Takeshita (Harajuku)", "coords": [35.67116, 139.70496], "hours": "Tiendas ~11:00–20:00" },
       {
         "name": "Mirador gratis del Gobierno Metropolitano (Shinjuku, piso 45)",
