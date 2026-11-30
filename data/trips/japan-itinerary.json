@@ -2688,26 +2688,85 @@
         "name": "Mercado exterior de Tsukiji (desayuno de sushi)",
         "coords": [35.66539, 139.77047],
         "icon": "🍣",
-        "hours": "Desde ~7:00; muchos puestos cierran ~14:00"
+        "hours": "Desde ~7:00; muchos puestos cierran ~14:00",
+        "about": "Lo que quedó del mercado de pescado más famoso (el mayorista se mudó a Toyosu en 2018): cientos de puestos de sushi, tamagoyaki y mariscos a la parrilla"
       },
-      { "name": "Jardín Hama-rikyū (casa de té junto al mar)", "coords": [35.66018, 139.76382], "hours": "9:00–17:00 · ¥300" },
-      { "name": "Tienda Uniqlo Ginza (la insignia, 12 pisos)", "coords": [35.6702, 139.76343], "hours": "11:00–21:00" },
-      { "name": "Papelería Itoya (Ginza)", "coords": [35.67296, 139.76743], "hours": "10:00–20:00" },
-      { "name": "Nissan Crossing (Ginza: autos y concept cars, gratis)", "coords": [35.67089, 139.76503], "icon": "🚗" },
-      { "name": "Toyosu Senkyaku Banrai (patio de comidas estilo Edo)", "coords": [35.64573, 139.78364], "icon": "🍱" },
-      { "name": "Daiba 1-chome: calle retro de la era Shōwa (DECKS)", "coords": [35.62921, 139.77591], "icon": "🕹️" },
-      { "name": "Estatua de la Libertad de Odaiba", "coords": [35.62787, 139.77183], "icon": "🗽" },
-      { "name": "Parque Odaiba Kaihin: Rainbow Bridge al atardecer", "coords": [35.63108, 139.77735], "hours": "Atardecer 16:28" },
-      { "name": "Gundam Unicorn de tamaño real (DiverCity)", "coords": [35.62444, 139.77549], "icon": "🤖", "hours": "De noche se ilumina" },
+      {
+        "name": "Jardín Hama-rikyū (casa de té junto al mar)",
+        "coords": [35.66018, 139.76382],
+        "hours": "9:00–17:00 · ¥300",
+        "about": "Antiguo jardín de los shōgun junto a la bahía, con un estanque de agua de mar y una casa de té sobre el agua donde tomás matcha con un dulce"
+      },
+      {
+        "name": "Tienda Uniqlo Ginza (la insignia, 12 pisos)",
+        "coords": [35.6702, 139.76343],
+        "hours": "11:00–21:00",
+        "about": "La tienda insignia de Uniqlo: 12 pisos, con más surtido que cualquier sucursal"
+      },
+      {
+        "name": "Papelería Itoya (Ginza)",
+        "coords": [35.67296, 139.76743],
+        "hours": "10:00–20:00",
+        "about": "Papelería legendaria de Ginza (desde 1904), con un clip rojo gigante en la fachada: 12 pisos de lapiceras, papel y postales"
+      },
+      {
+        "name": "Nissan Crossing (Ginza: autos y concept cars, gratis)",
+        "coords": [35.67089, 139.76503],
+        "icon": "🚗",
+        "about": "Showroom de Nissan en la esquina principal de Ginza: autos nuevos y concept cars, entrada gratis"
+      },
+      {
+        "name": "Toyosu Senkyaku Banrai (patio de comidas estilo Edo)",
+        "coords": [35.64573, 139.78364],
+        "icon": "🍱",
+        "about": "Patio de comidas (2024) al lado del mercado de Toyosu, armado como una calle de la época Edo"
+      },
+      {
+        "name": "Daiba 1-chome: calle retro de la era Shōwa (DECKS)",
+        "coords": [35.62921, 139.77591],
+        "icon": "🕹️",
+        "about": "Un piso del shopping DECKS ambientado como una calle de los años 60: dulces viejos, juegos retro y carteles de época"
+      },
+      {
+        "name": "Estatua de la Libertad de Odaiba",
+        "coords": [35.62787, 139.77183],
+        "icon": "🗽",
+        "about": "Réplica de 12 m de la Estatua de la Libertad, de cara al Rainbow Bridge y la bahía"
+      },
+      {
+        "name": "Parque Odaiba Kaihin: Rainbow Bridge al atardecer",
+        "coords": [35.63108, 139.77735],
+        "hours": "Atardecer 16:28",
+        "about": "Playa artificial de Odaiba con la vista clásica del Rainbow Bridge y el skyline de Tokio detrás"
+      },
+      {
+        "name": "Gundam Unicorn de tamaño real (DiverCity)",
+        "coords": [35.62444, 139.77549],
+        "icon": "🤖",
+        "hours": "De noche se ilumina",
+        "about": "Gundam de 19,7 m frente al shopping DiverCity. De noche se ilumina y a ciertas horas se transforma con luces"
+      },
       {
         "name": "teamLab Planets (Toyosu)",
         "coords": [35.64938, 139.78973],
         "icon": "🌌",
         "hours": "Franja ~18:30 (abre 8:00–22:00, última entrada 21:00). Caminás descalzo: llevá ropa que se pueda arremangar",
-        "night": true
+        "night": true,
+        "about": "Museo de arte digital inmersivo: caminás descalzo, en algunas salas con agua hasta las rodillas, entre luces, espejos y un jardín de orquídeas colgantes"
       },
-      { "name": "Hibiya Okuroji (tiendas bajo las vías)", "coords": [35.67058, 139.75936], "icon": "🧱" },
-      { "name": "Yūrakuchō Sanchoku Yokocho (izakayas bajo las vías)", "coords": [35.67213, 139.76033], "icon": "🏮", "night": true }
+      {
+        "name": "Hibiya Okuroji (tiendas bajo las vías)",
+        "coords": [35.67058, 139.75936],
+        "icon": "🧱",
+        "about": "Pasaje bajo los arcos de ladrillo de una vía de tren de hace más de 100 años, entre Yūrakuchō y Shimbashi: tiendas y bares de diseño"
+      },
+      {
+        "name": "Yūrakuchō Sanchoku Yokocho (izakayas bajo las vías)",
+        "coords": [35.67213, 139.76033],
+        "icon": "🏮",
+        "night": true,
+        "about": "Callejón de izakayas bajo las vías en Yūrakuchō, con comida de distintas regiones: ruidoso y lleno de oficinistas"
+      }
     ],
     "budget": "$133",
     "isTransit": false,
@@ -2821,25 +2880,57 @@
     "checkIn": "16:00–00:00",
     "checkOut": "hasta 10:00",
     "pois": [
-      { "name": "Santuario Meiji Jingū (bosque y torii gigante)", "coords": [35.67484, 139.69963], "hours": "Abre al amanecer · gratis" },
-      { "name": "Jardín Shinjuku Gyoen (arces y ginkgos)", "coords": [35.68507, 139.70955], "hours": "9:00–16:30 (entrada hasta 16:00) · lunes cerrado" },
-      { "name": "Cementerio de Yanaka (avenida de árboles y gatos)", "coords": [35.72475, 139.77084], "icon": "🍂" },
+      {
+        "name": "Santuario Meiji Jingū (bosque y torii gigante)",
+        "coords": [35.67484, 139.69963],
+        "hours": "Abre al amanecer · gratis",
+        "about": "Santuario de 1920 dedicado al emperador Meiji, dentro de un bosque de 70 hectáreas plantado a mano. El torii de madera de la entrada mide 12 m"
+      },
+      {
+        "name": "Jardín Shinjuku Gyoen (arces y ginkgos)",
+        "coords": [35.68507, 139.70955],
+        "hours": "9:00–16:30 (entrada hasta 16:00) · lunes cerrado",
+        "about": "Antiguo jardín imperial con tres estilos (japonés, inglés y francés); a principios de diciembre tiene arces rojos y ginkgos amarillos"
+      },
+      {
+        "name": "Cementerio de Yanaka (avenida de árboles y gatos)",
+        "coords": [35.72475, 139.77084],
+        "icon": "🍂",
+        "about": "Cementerio enorme y tranquilo con una avenida de árboles, gatos callejeros y la tumba del último shōgun, Tokugawa Yoshinobu"
+      },
       {
         "name": "Escalera Yūyake Dandan y calle Yanaka Ginza",
         "coords": [35.72765, 139.76717],
         "byTransit": true,
-        "hours": "Atardecer 16:28; las tiendas cierran ~18:00"
+        "hours": "Atardecer 16:28; las tiendas cierran ~18:00",
+        "about": "La «escalera del atardecer», que baja a Yanaka Ginza: una calle comercial de posguerra con croquetas, dulces caseros y gatos"
       },
       {
         "name": "Jardín Rikugien (iluminado de noche)",
         "coords": [35.7334, 139.7463],
         "hours": "Iluminación 18:00–20:30 (última entrada 19:30) · 25 nov–6 dic",
         "night": true,
-        "byTransit": true
+        "byTransit": true,
+        "about": "Jardín de paseo de 1702 que recrea 88 escenas de poemas clásicos; en otoño iluminan los arces de noche"
       },
-      { "name": "Templo Benten-dō del estanque Shinobazu (Ueno)", "coords": [35.71214, 139.7711], "icon": "⛩️" },
-      { "name": "Ameyoko", "coords": [35.71002, 139.77454] },
-      { "name": "GINZA KAREN Asakusa: plan B para la valija", "coords": [35.71172, 139.79758], "icon": "🧳", "hours": "Todos los días 10:00–22:00" }
+      {
+        "name": "Templo Benten-dō del estanque Shinobazu (Ueno)",
+        "coords": [35.71214, 139.7711],
+        "icon": "⛩️",
+        "about": "Templo octogonal en una isla del estanque Shinobazu, dedicado a Benten, la diosa de la música y la fortuna"
+      },
+      {
+        "name": "Ameyoko",
+        "coords": [35.71002, 139.77454],
+        "about": "Calle-mercado bajo las vías entre Ueno y Okachimachi: ropa, dulces y frutas baratas. Nació como mercado negro de posguerra"
+      },
+      {
+        "name": "GINZA KAREN Asakusa: plan B para la valija",
+        "coords": [35.71172, 139.79758],
+        "icon": "🧳",
+        "hours": "Todos los días 10:00–22:00",
+        "about": "Tienda tax-free en Asakusa: el plan B para la valija si no la conseguís antes"
+      }
     ],
     "budget": "$108",
     "isTransit": false,
@@ -2959,35 +3050,40 @@
         "coords": [35.70686, 139.64608],
         "icon": "♻️",
         "byTransit": true,
-        "hours": "Varias sucursales en la zona norte"
+        "hours": "Varias sucursales en la zona norte",
+        "about": "Tiendas de reciclaje del barrio de Kōenji: muebles, vajilla y electrodomésticos usados a buen precio"
       },
       {
         "name": "Gonnosuke (古道具 権ノ助, objetos de la era Shōwa)",
         "coords": [35.70621, 139.65118],
         "icon": "♻️",
         "byTransit": true,
-        "hours": "~10:00–20:00 · cierra algunos lun y mié"
+        "hours": "~10:00–20:00 · cierra algunos lun y mié",
+        "about": "Tienda de objetos viejos de la era Shōwa (1926–1989): juguetes, carteles, vajilla y curiosidades"
       },
       {
         "name": "Nakano Broadway (Mandarake y tienditas chicas)",
         "coords": [35.70924, 139.66569],
         "icon": "🤓",
         "byTransit": true,
-        "hours": "Tiendas ~12:00–20:00"
+        "hours": "Tiendas ~12:00–20:00",
+        "about": "Galería de 1966 con cientos de tiendas otaku: Mandarake en varios pisos, figuras, relojes y cosas retro"
       },
       {
         "name": "Santuario Chichibu: carrozas del Yomatsuri",
         "coords": [35.99758, 139.08424],
         "icon": "🏮",
         "night": true,
-        "hours": "Carrozas iluminadas de tarde y noche"
+        "hours": "Carrozas iluminadas de tarde y noche",
+        "about": "Santuario de más de 2000 años en el centro de Chichibu; en el Yomatsuri, las carrozas gigantes iluminadas salen de acá"
       },
       {
         "name": "Fuegos artificiales del Chichibu Yomatsuri (parque Hitsujiyama)",
         "coords": [35.98532, 139.08831],
         "icon": "🎆",
         "night": true,
-        "hours": "19:30–22:00 · final 21:50 · ~5.000 fuegos. Mirá cerca de la estación: el tren sale 22:02"
+        "hours": "19:30–22:00 · final 21:50 · ~5.000 fuegos. Mirá cerca de la estación: el tren sale 22:02",
+        "about": "El Yomatsuri es uno de los tres grandes festivales de carrozas de Japón (Patrimonio de la UNESCO): las carrozas suben la cuesta mientras explotan los fuegos"
       }
     ],
     "budget": "$116",
@@ -3064,30 +3160,75 @@
     "checkIn": "15:00–23:00",
     "checkOut": "hasta 10:00",
     "pois": [
-      { "name": "Jardín Koishikawa Kōrakuen", "coords": [35.70536, 139.74915], "hours": "9:00–17:00 · ¥300" },
-      { "name": "Yodobashi Akiba y Kitamura Camera (usados)", "coords": [35.6986, 139.7745], "icon": "📷" },
-      { "name": "Akizuki Denshi (秋月電子通商)", "coords": [35.69935, 139.76981], "icon": "🔌", "hours": "Abre ~11:00 (confirmalo)" },
-      { "name": "Sengoku Densho (千石電商)", "coords": [35.69933, 139.77022], "icon": "🔌" },
-      { "name": "Suruga-ya Akihabara Honkan (también Ekimae y Game-kan)", "coords": [35.70156, 139.77183], "icon": "♻️", "hours": "Lun–vie 11:00–21:00" },
-      { "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)", "coords": [35.69905, 139.77084], "icon": "🕹️" },
+      {
+        "name": "Jardín Koishikawa Kōrakuen",
+        "coords": [35.70536, 139.74915],
+        "hours": "9:00–17:00 · ¥300",
+        "about": "Uno de los jardines más viejos de Tokio (1629), con un puente de piedra en forma de luna llena y arces"
+      },
+      {
+        "name": "Yodobashi Akiba y Kitamura Camera (usados)",
+        "coords": [35.6986, 139.7745],
+        "icon": "📷",
+        "about": "Megatienda de electrónica de varios pisos al lado de la estación; Kitamura Camera vende cámaras y lentes usados"
+      },
+      {
+        "name": "Akizuki Denshi (秋月電子通商)",
+        "coords": [35.69935, 139.76981],
+        "icon": "🔌",
+        "hours": "Abre ~11:00 (confirmalo)",
+        "about": "Tiendita mítica de componentes electrónicos: kits, Arduino, sensores y LEDs, muy baratos"
+      },
+      {
+        "name": "Sengoku Densho (千石電商)",
+        "coords": [35.69933, 139.77022],
+        "icon": "🔌",
+        "about": "Componentes electrónicos en varios pisos: cables, conectores, herramientas y módulos"
+      },
+      {
+        "name": "Suruga-ya Akihabara Honkan (también Ekimae y Game-kan)",
+        "coords": [35.70156, 139.77183],
+        "icon": "♻️",
+        "hours": "Lun–vie 11:00–21:00",
+        "about": "Cadena japonesa de segunda mano: juegos, consolas retro, anime y figuras. El Honkan es el edificio principal"
+      },
+      {
+        "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)",
+        "coords": [35.69905, 139.77084],
+        "icon": "🕹️",
+        "about": "Arcades de varios pisos: GiGO (la ex-SEGA) con grúas y juegos de ritmo; Taito HEY con shoot 'em ups y retro"
+      },
       {
         "name": "Taito Station Akihabara (GITADORA, Taiko, cabinas Gundam)",
         "coords": [35.70024, 139.77174],
         "icon": "🕹️",
-        "hours": "~10:00–23:30 (confirmalo)"
+        "hours": "~10:00–23:30 (confirmalo)",
+        "about": "Arcade de varios pisos con juegos de ritmo como GITADORA y Taiko no Tatsujin, y cabinas de Gundam"
       },
-      { "name": "Tienda Mandarake Complex", "coords": [35.70035, 139.77053], "hours": "12:00–20:00" },
-      { "name": "Calle Kappabashi (utensilios de cocina)", "coords": [35.71306, 139.7885], "hours": "Tiendas ~9:00–17:00" },
+      {
+        "name": "Tienda Mandarake Complex",
+        "coords": [35.70035, 139.77053],
+        "hours": "12:00–20:00",
+        "about": "Edificio negro de 8 pisos con manga, anime, juguetes y figuras de segunda mano"
+      },
+      {
+        "name": "Calle Kappabashi (utensilios de cocina)",
+        "coords": [35.71306, 139.7885],
+        "hours": "Tiendas ~9:00–17:00",
+        "about": "Calle de ~800 m con más de 100 tiendas de cocina: cuchillos, vajilla y las réplicas de comida de plástico"
+      },
       {
         "name": "Calle Nakamise y templo Sensō-ji (iluminado de noche)",
         "coords": [35.7134, 139.79553],
-        "hours": "Nakamise cierra ~19:00; el templo se ilumina de noche"
+        "hours": "Nakamise cierra ~19:00; el templo se ilumina de noche",
+        "about": "El templo más viejo de Tokio (año 628), con la puerta Kaminarimon y su farol rojo gigante. Nakamise es la calle de puestos que lleva al templo"
       },
       {
         "name": "Tokyo Skytree y Solamachi (Pokémon Center, Kirby Café)",
         "coords": [35.71006, 139.8107],
         "icon": "🗼",
-        "hours": "Mirador 10:00–22:00 (última entrada 21:00) · Solamachi 10:00–21:00"
+        "hours": "Mirador 10:00–22:00 (última entrada 21:00) · Solamachi 10:00–21:00",
+        "about": "La torre más alta de Japón (634 m), con el mirador a 350 m. Abajo, el shopping Solamachi con el Pokémon Center y el Kirby Café"
       }
     ],
     "budget": "$110",
@@ -3150,7 +3291,9 @@
     "accommodation": "---",
     "zona": "Aeropuerto de Narita",
     "accommodationCoords": [35.772, 140.3929],
-    "pois": [{ "name": "Aeropuerto de Narita", "coords": [35.77587, 140.39331] }],
+    "pois": [
+      { "name": "Aeropuerto de Narita", "coords": [35.77587, 140.39331], "about": "El aeropuerto internacional de Tokio, a ~40 min de Nippori en el Skyliner" }
+    ],
     "budget": "$51",
     "isTransit": true,
     "activitiesDay": [
