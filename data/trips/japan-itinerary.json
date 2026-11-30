@@ -2504,29 +2504,82 @@
     "checkIn": "16:00–00:00",
     "checkOut": "hasta 10:00",
     "pois": [
-      { "name": "Avenida de ginkgos de Jingu Gaien (entrada por Aoyama-dori)", "coords": [35.67131, 139.72064] },
+      {
+        "name": "Avenida de ginkgos de Jingu Gaien (entrada por Aoyama-dori)",
+        "coords": [35.67131, 139.72064],
+        "about": "Avenida de ~300 m con 146 ginkgos en dos filas que lleva al Museo Memorial Meiji; en otoño es un túnel amarillo"
+      },
       {
         "name": "Mirador gratis del Gobierno Metropolitano (Shinjuku, piso 45)",
         "coords": [35.68963, 139.69209],
         "icon": "🌇",
-        "hours": "Gratis, sin reserva · Sur 9:30–22:00 (entrada hasta 21:30) · Norte hasta 17:30 · atardecer 16:28"
+        "hours": "Gratis, sin reserva · Sur 9:30–22:00 (entrada hasta 21:30) · Norte hasta 17:30 · atardecer 16:28",
+        "about": "Las dos torres del Gobierno de Tokio, de Kenzō Tange (1991). Desde el piso 45 ves la ciudad entera gratis y, si está despejado, el Fuji"
       },
-      { "name": "Omoide Yokochō (callejón de los recuerdos)", "coords": [35.6927, 139.69958], "icon": "🏮" },
-      { "name": "Gato 3D gigante de Cross Shinjuku Vision", "coords": [35.69269, 139.70083], "icon": "🐈" },
-      { "name": "Cabeza de Godzilla (Hotel Gracery, Kabukichō)", "coords": [35.69505, 139.70191], "icon": "🦖" },
-      { "name": "Tokyu Kabukichō Tower", "coords": [35.69575, 139.70059], "icon": "🏙️" },
-      { "name": "Shinjuku Golden Gai (callejones)", "coords": [35.69411, 139.70476], "icon": "🏮" },
+      {
+        "name": "Omoide Yokochō (callejón de los recuerdos)",
+        "coords": [35.6927, 139.69958],
+        "icon": "🏮",
+        "about": "Callejón de posguerra pegado a la salida oeste: decenas de puestitos de yakitori de 6–10 asientos, humo y farolitos rojos"
+      },
+      {
+        "name": "Gato 3D gigante de Cross Shinjuku Vision",
+        "coords": [35.69269, 139.70083],
+        "icon": "🐈",
+        "about": "Pantalla curva en la esquina del edificio Cross Shinjuku: un gato calicó gigante que parece salirse del edificio, cada 15 min (:00, :15, :30, :45)"
+      },
+      {
+        "name": "Cabeza de Godzilla (Hotel Gracery, Kabukichō)",
+        "coords": [35.69505, 139.70191],
+        "icon": "🦖",
+        "about": "Cabeza de Godzilla a escala real asomada sobre el edificio de Toho, el estudio que lo creó en 1954. Se ve gratis desde la calle e iluminada de noche"
+      },
+      {
+        "name": "Tokyu Kabukichō Tower",
+        "coords": [35.69575, 139.70059],
+        "icon": "🏙️",
+        "about": "Rascacielos de 48 pisos (2023) con hotel, cines y teatro; en el piso 2, Kabukichō Yokochō, un patio de comidas lleno de neón"
+      },
+      {
+        "name": "Shinjuku Golden Gai (callejones)",
+        "coords": [35.69411, 139.70476],
+        "icon": "🏮",
+        "about": "Seis callejones angostos con ~200 bares diminutos de 5–10 asientos; casi todos cobran entrada. Para caminarlos y mirar"
+      },
       {
         "name": "Shin-Okubo: barrio coreano (cena de comida callejera)",
         "coords": [35.70102, 139.70194],
         "icon": "🇰🇷",
         "night": true,
-        "hours": "Puestos y restaurantes hasta ~22:00"
+        "hours": "Puestos y restaurantes hasta ~22:00",
+        "about": "El barrio coreano de Tokio: tiendas de K-pop y cosmética, y comida callejera: hotteok, corn dogs con queso, tteokbokki"
       },
-      { "name": "Cruce de Shibuya", "coords": [35.6595, 139.7005], "icon": "🚦" },
-      { "name": "Miyashita Park (parque en la azotea)", "coords": [35.66179, 139.70185], "icon": "🌳" },
-      { "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)", "coords": [35.66193, 139.69875], "hours": "11:00–21:00", "icon": "🎮" },
-      { "name": "HARAJUKU OUTLET MALL: la valija de 23 kg", "coords": [35.67067, 139.70572], "icon": "🧳", "hours": "Todos los días 10:00–21:00" }
+      {
+        "name": "Cruce de Shibuya",
+        "coords": [35.6595, 139.7005],
+        "icon": "🚦",
+        "about": "El cruce peatonal más famoso del mundo: en cada verde cruzan miles de personas en todas direcciones. Al lado está la estatua de Hachikō"
+      },
+      {
+        "name": "Miyashita Park (parque en la azotea)",
+        "coords": [35.66179, 139.70185],
+        "icon": "🌳",
+        "about": "Parque en la azotea de un shopping (2020): césped, skate y vóley arriba; abajo, Shibuya Yokochō con comida de todo Japón"
+      },
+      {
+        "name": "Shibuya Parco (Nintendo Tokyo, Pokémon Center, Jump Shop)",
+        "coords": [35.66193, 139.69875],
+        "hours": "11:00–21:00",
+        "icon": "🎮",
+        "about": "Shopping de cultura pop: en el piso 6 están Nintendo Tokyo, el Pokémon Center y la Jump Shop"
+      },
+      {
+        "name": "HARAJUKU OUTLET MALL: la valija de 23 kg",
+        "coords": [35.67067, 139.70572],
+        "icon": "🧳",
+        "hours": "Todos los días 10:00–21:00",
+        "about": "Tienda a 2 min de la estación Harajuku donde comprás la valija de 23 kg para la vuelta"
+      }
     ],
     "budget": "$114",
     "isTransit": false,

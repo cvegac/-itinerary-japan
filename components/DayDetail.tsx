@@ -316,6 +316,11 @@ export default function DayDetail({
                         {poi.hours}
                       </span>
                     )}
+                    {poi.about && (
+                      <span aria-label="Qué es" className="block text-xs text-fg">
+                        {poi.about}
+                      </span>
+                    )}
                     {leg && (
                       <span className="block text-xs text-muted">
                         {leg.from === "lodging" ? "Desde el hospedaje: " : ""}

@@ -74,6 +74,20 @@ describe("DayDetail", () => {
     expect(within(cena).queryByLabelText("Horario")).toBeNull();
   });
 
+  it("explica qué es cada lugar que tiene descripción, para reconocerlo caminando", () => {
+    const withAbout = makeDay("2026-11-02", "Lun", {
+      pois: [
+        { name: "Golden Gai", coords: [35.694, 139.705], about: "Seis callejones con 200 bares diminutos" },
+        { name: "Cena en Asakusa", coords: [35.71, 139.79] },
+      ],
+    });
+    render(<DayDetail day={withAbout} />);
+    const places = screen.getByRole("list", { name: "Lugares del día" });
+    const [gai, cena] = within(places).getAllByRole("button", { name: /Golden|Cena/ });
+    expect(within(gai).getByLabelText("Qué es").textContent).toBe("Seis callejones con 200 bares diminutos");
+    expect(within(cena).queryByLabelText("Qué es")).toBeNull();
+  });
+
   it("en un día de traslado muestra dónde amanecés y dónde dormís", () => {
     const yesterday = makeDay("2026-11-01", "Dom", { accommodation: "Tokyo Ueno New Izu Hotel", zona: "Ueno" });
     render(<DayDetail day={day} morningLodging={yesterday} />);
