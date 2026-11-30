@@ -2816,7 +2816,7 @@
     "label": "Segunda mano en Kōenji y Nakano, y fuegos artificiales del Chichibu Yomatsuri",
     "location": "Tokio",
     "category": "Naturaleza",
-    "notes": "Cambio de hospedaje: dejá la valija en el Nagomi temprano. A la mañana, segunda mano local: Kōenji (Shirouto no Ran, reciclaje de barrio; Gonnosuke, objetos de la era Shōwa, ~10:00–20:00; ropa usada barata como PAPER MOON) y las tienditas chicas de Nakano Broadway (abren ~12:00). Volvé a Nippori para el check-in de las 15:00: la recepción del Nagomi cierra a las 23:00 y esta noche volvés pasada la medianoche. A la tarde, Chichibu Yomatsuri: uno de los 3 grandes festivales de carrozas de Japón (patrimonio de la UNESCO), con carrozas gigantes iluminadas y ~5.000 fuegos artificiales de 19:30 a 22:00 (final 21:50) desde el parque Hitsujiyama. Seibu agrega Laview extra ese día: ida en el むさし23号 (Ikebukuro 16:00 → Seibu-Chichibu 17:31) y vuelta en el むさし64号 (22:24 → Ikebukuro 23:44), el ÚLTIMO a Ikebukuro. Todos los asientos son reservados: comprá ida y vuelta YA en Smooz (la web de Seibu) o en una máquina de Seibu; se agotan. Expreso ¥900 por tramo + boleto ¥800. Mirá los fuegos del lado de la estación Seibu-Chichibu y salí 21:55 para llegar al tren; si lo perdés, el 92号 de las 23:04 solo llega a Tokorozawa. Abrigate: a la noche hace ~0 °C",
+    "notes": "Cambio de hospedaje: dejá la valija en el Nagomi temprano. A la mañana, segunda mano local: Kōenji (Shirouto no Ran, reciclaje de barrio; Gonnosuke, objetos de la era Shōwa, ~10:00–20:00; ropa usada barata como PAPER MOON) y las tienditas chicas de Nakano Broadway (abren ~12:00). Volvé a Nippori para el check-in de las 15:00: la recepción del Nagomi cierra a las 23:00 y esta noche volvés pasada la medianoche. A la tarde, Chichibu Yomatsuri: uno de los 3 grandes festivales de carrozas de Japón (patrimonio de la UNESCO), con carrozas gigantes iluminadas y ~5.000 fuegos artificiales de 19:30 a 22:00 (final 21:50) desde el parque Hitsujiyama. Ida en el Laview むさし23号 (Ikebukuro 16:00 → Seibu-Chichibu 17:31): asiento reservado en Smooz (la web de Seibu), expreso ¥900 + boleto ¥800 con la Suica. Smooz no acepta débito: tarjeta de crédito a tu nombre o PayPay. La vuelta en Laview está AGOTADA (revisado el 30 nov: 21:04, 21:21, 21:34 y 22:24 llenos), así que volvés en el tren especial del festival sin reserva: 快速急行 de las 22:02, arranca en Seibu-Chichibu y va directo a Ikebukuro (23:48), solo con la Suica (¥800). Mirá los fuegos cerca de la estación y metete en la fila del andén apenas termine el final (21:50) para ir sentado. Plan B: el local de las 22:15 a Hannō y el 準急 de las 23:08 → Ikebukuro 0:03 → Nippori 0:24. Abrigate: a la noche hace ~0 °C",
     "weekday": "Jue",
     "food": "Almuerzo en Kōenji; puestos del festival en Chichibu (yakisoba, amazake caliente)",
     "transport": [
@@ -2873,13 +2873,13 @@
       },
       {
         "mode": "tren",
-        "line": "Seibu Laview むさし64号 (asiento reservado)",
+        "line": "Seibu 快速急行 especial del Yomatsuri (sin reserva)",
         "from": "Seibu-Chichibu",
         "to": "Ikebukuro",
-        "duration": "1h20 (22:24 → 23:44)",
-        "cost": { "amount": 1700, "currency": "JPY", "detail": "boleto ¥800 + expreso ¥900" },
-        "pay": ["suica", "tarjeta"],
-        "note": "El ÚLTIMO a Ikebukuro. El anterior: ちちぶ60号 21:24 → 22:46",
+        "duration": "1h46 (22:02 → 23:48)",
+        "cost": { "amount": 800, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "note": "Arranca en Seibu-Chichibu: hacé fila para ir sentado. Plan B: local 22:15 → Hannō, 準急 23:08 → Ikebukuro 0:03",
         "vuelta": true
       },
       {
@@ -2890,7 +2890,7 @@
         "duration": "~15min",
         "cost": { "amount": 180, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Llegás ~0:05; al Nagomi son 12 min a pie",
+        "note": "Yamanote de las 23:59 → Nippori 0:11; al Nagomi son 12 min a pie",
         "vuelta": true
       }
     ],
@@ -2936,10 +2936,10 @@
         "coords": [35.98532, 139.08831],
         "icon": "🎆",
         "night": true,
-        "hours": "19:30–22:00 · final 21:50 · ~5.000 fuegos"
+        "hours": "19:30–22:00 · final 21:50 · ~5.000 fuegos. Mirá cerca de la estación: el tren sale 22:02"
       }
     ],
-    "budget": "$122",
+    "budget": "$116",
     "isTransit": false,
     "activitiesDay": [
       "Kōenji: Shirouto no Ran, Gonnosuke y ropa usada barata",

@@ -5,9 +5,9 @@ export const NOTES: TripNotes = {
   tasks: [
     {
       id: "laview-chichibu",
-      text: "Comprar el Laview a Chichibu del 3 dic: ida むさし23号 y vuelta むさし64号",
+      text: "Comprar el Laview de ida a Chichibu del 3 dic: むさし23号, Ikebukuro 16:00",
       detail:
-        "Para los fuegos del Chichibu Yomatsuri. Todos los asientos son reservados y se agotan: en Smooz (la web de Seibu) o en una máquina de Seibu. Ida Ikebukuro 16:00 → Seibu-Chichibu 17:31; vuelta 22:24 → Ikebukuro 23:44 (el último). Expreso ¥900 por tramo; el boleto (¥800) va con la Suica",
+        "Para los fuegos del Chichibu Yomatsuri. En Smooz (la web de Seibu), «comprar sin registrarse»: pide email y teléfono, y paga con tarjeta de CRÉDITO a tu nombre o PayPay (no débito). Expreso ¥900; el boleto (¥800) va con la Suica. Cambio o devolución hasta la salida (¥100). La vuelta en Laview está agotada: volvés en el tren especial sin reserva de las 22:02",
       date: "2026-11-30",
     },
     {
