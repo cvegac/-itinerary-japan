@@ -363,6 +363,54 @@ export const NOTES: TripNotes = {
       ],
     },
     {
+      id: "precios-nuevo",
+      emoji: "🏷️",
+      title: "Precios de referencia (nuevo)",
+      summary: "Lo que cuesta nuevo, para comparar con la segunda mano",
+      sections: [
+        {
+          title: "Cómo usarlo",
+          items: [
+            "Precios nuevos vistos en tienda el 30 nov–1 dic, con el impuesto incluido. Figuras, kits y rompecabezas los comprás de segunda mano y sin abrir (未開封): si el usado no sale bastante más barato que esto, no conviene",
+          ],
+        },
+        {
+          title: "Kits de miniaturas japonesas (BILLY, hechos en Japón)",
+          items: [
+            "Gatitos «Cat Miniature Life» (onsen, hanami, noche, banquete): ¥2,640",
+            "Tienditas japonesas (casa de zenzai, de onigiri) y altar de muñecas hina de 5 pisos: ¥3,740",
+            "Otros de la misma línea: ¥4,070 y ¥5,720",
+          ],
+        },
+        {
+          title: "Maquetas de madera ki-gu-mi",
+          items: [
+            "Barcos de One Piece (Going Merry, Thousand Sunny, Red Force, Victoria Punk): ¥5,478",
+            "Kaminarimon a color (64 piezas) y Fushimi Inari: ¥5,258",
+            "Shenlong de Dragon Ball (577 piezas): ¥7,700",
+            "Grandes, como la puerta Yōmeimon de Nikkō a color: ~¥16,500",
+          ],
+        },
+        {
+          title: "Maquetas de madera con luz y música (Rolife / ROKR)",
+          items: [
+            "Fábrica de regalos EAB01 (449 piezas): ¥8,580",
+            "Tren entre cerezos AMT02 (283 piezas): ¥7,260",
+            "Carrusel AMC01 (268 piezas): ¥7,150",
+            "Es una marca china que se vende en todo el mundo: antes de comprarla acá, mirá el precio online en Colombia",
+          ],
+        },
+        {
+          title: "Peluches Pokémon (línea All Star, talla S)",
+          items: [
+            "Pikachu, Pichu, Piplup y la mayoría: ¥1,980",
+            "Magikarp: ¥2,200 · Dragonite: ¥2,640 · Blastoise y Charizard: ¥3,080",
+            "Almohadones grandes (Slowpoke, Snorlax): ¥5,500 · Psyduck y Gengar: ¥6,600",
+          ],
+        },
+      ],
+    },
+    {
       id: "seguro",
       emoji: "🩺",
       title: "Seguro de viaje",
