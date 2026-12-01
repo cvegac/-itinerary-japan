@@ -2589,7 +2589,7 @@
     "label": "Tsukiji, Ginza, teamLab y Odaiba de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va DE NOCHE: sacá la franja de ~18:30 (precio dinámico, ~¥3,800; abre 8:00–22:00 y la última entrada es a las 21:00; no se puede cancelar). De noche el Moss Garden al aire libre se ilumina y las orquídeas del Floating Flower Garden huelen más. Orden de la tarde: almuerzo en Senkyaku Banrai, Yurikamome a Daiba para el atardecer (16:27) y el Gundam iluminado, vuelta a Shin-Toyosu (~15 min) para teamLab y, al salir, la Yurakucho Line de Toyosu a Yūrakuchō para las izakayas. Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día). De tu lista de Google Maps: Nissan Crossing en la esquina de Ginza 4-chome (gratis), almuerzo en Toyosu Senkyaku Banrai (a ~5 min de Shin-Toyosu), la calle retro de Daiba 1-chome y la Estatua de la Libertad antes del atardecer, y Hibiya Okuroji de camino a las izakayas de Yūrakuchō",
+    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va DE NOCHE: YA RESERVADO, entrada entre las 19:00 y las 19:30 (el QR está en tu email; abre hasta las 22:00; no se puede cancelar). De noche el Moss Garden al aire libre se ilumina y las orquídeas del Floating Flower Garden huelen más. Orden de la tarde: almuerzo en Senkyaku Banrai, Yurikamome a Daiba para el atardecer (16:27) y el Gundam iluminado, vuelta a Shin-Toyosu (~15 min) para teamLab y, al salir, la Yurakucho Line de Toyosu a Yūrakuchō para las izakayas. Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día). De tu lista de Google Maps: Nissan Crossing en la esquina de Ginza 4-chome (gratis), almuerzo en Toyosu Senkyaku Banrai (a ~5 min de Shin-Toyosu), la calle retro de Daiba 1-chome y la Estatua de la Libertad antes del atardecer, y Hibiya Okuroji de camino a las izakayas de Yūrakuchō",
     "weekday": "Mar",
     "food": "Sushi de desayuno en Tsukiji; yakitori y cerveza bajo las vías en Yūrakuchō",
     "transport": [
@@ -2633,7 +2633,7 @@
         "duration": "~15min",
         "cost": { "amount": 340, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Después del Gundam, para la franja de teamLab de ~18:30"
+        "note": "Después del Gundam iluminado: salí de Daiba ~18:30 para entrar a teamLab entre las 19:00 y las 19:30"
       },
       {
         "mode": "metro",
@@ -2733,7 +2733,7 @@
         "name": "teamLab Planets (Toyosu)",
         "coords": [35.64938, 139.78973],
         "icon": "🌌",
-        "hours": "Franja ~18:30 (abre 8:00–22:00, última entrada 21:00). Caminás descalzo: llevá ropa que se pueda arremangar",
+        "hours": "Reservado: entrada 19:00–19:30 (cierra 22:00). Caminás descalzo: llevá ropa que se pueda arremangar",
         "night": true,
         "about": "Museo de arte digital inmersivo: caminás descalzo, en algunas salas con agua hasta las rodillas, entre luces, espejos y un jardín de orquídeas colgantes"
       },
@@ -2764,7 +2764,7 @@
       "Daiba 1-chome (calle retro) y la Estatua de la Libertad",
       "Atardecer con el Rainbow Bridge en Odaiba",
       "Gundam Unicorn iluminado",
-      { "text": "teamLab Planets de noche (con reserva, ~18:30)", "price": { "amount": 3800, "currency": "JPY", "approx": true } },
+      { "text": "teamLab Planets de noche (reservado, entrada 19:00–19:30)", "price": { "amount": 3800, "currency": "JPY", "approx": true } },
       "Hibiya Okuroji",
       "Cena en las izakayas bajo las vías de Yūrakuchō"
     ],
