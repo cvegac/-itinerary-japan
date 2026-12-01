@@ -3099,12 +3099,12 @@
   },
   {
     "date": "2026-12-04",
-    "label": "Akihabara, Asakusa y teamLab en el jardín Hama-rikyū de noche",
+    "label": "Akihabara, Asakusa y compras de último momento (Uniqlo y ABC-MART)",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Segunda mano en Akihabara: solo Suruga-ya (Honkan, Ekimae, Game-kan, Anime-Hobby-kan y la tienda de maquetas; lun–vie 11:00–21:00), a pasos de Akizuki. Sus precios son de cadena, no de turista; las tiendas independientes de la zona se sacaron. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Toei Asakusa Line directo a Shimbashi (~15 min) y ~10 min a pie a teamLab Hama-rikyū: sacá la franja de ~19:00 (última entrada 20:30; ¥2,500, se puede cambiar o cancelar). Es al aire libre y oscuro: zapatillas y abrigo. La Skytree se sacó para hacer lugar a esto. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
+    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Segunda mano en Akihabara: solo Suruga-ya (Honkan, Ekimae, Game-kan, Anime-Hobby-kan y la tienda de maquetas; lun–vie 11:00–21:00), a pasos de Akizuki. Sus precios son de cadena, no de turista; las tiendas independientes de la zona se sacaron. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Ginza Line de vuelta hasta Suehirochō (~10 min) y a Yodobashi Akiba para las compras de último momento: UNIQLO y ABC-MART MEGA STAGE (zapatillas) están adentro del mismo edificio y abren hasta las 22:00. Así no cargás bolsas todo el día. teamLab Hama-rikyū se sacó: no alcanzaba. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
     "weekday": "Vie",
-    "food": "Melon pan en Asakusa; cena por Shimbashi antes o después de teamLab",
+    "food": "Melon pan en Asakusa; cena por Akihabara a la noche",
     "transport": [
       {
         "mode": "tren",
@@ -3138,21 +3138,21 @@
       },
       {
         "mode": "metro",
-        "line": "Toei Asakusa Line",
+        "line": "Metro Ginza Line (hasta Suehirochō)",
         "from": "Asakusa",
-        "to": "Shimbashi",
-        "duration": "~15min",
-        "cost": { "amount": 220, "currency": "JPY", "approx": true },
+        "to": "Akihabara",
+        "duration": "~10min",
+        "cost": { "amount": 180, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Directo, sin cambios. De Shimbashi al jardín son ~10 min a pie (entrada por el lado de Shiodome)"
+        "note": "De Suehirochō caminás ~5 min a Yodobashi Akiba (del otro lado de la estación de Akihabara)"
       },
       {
         "mode": "tren",
         "line": "JR Yamanote o Keihin-Tohoku",
-        "from": "Shimbashi",
+        "from": "Akihabara",
         "to": "Nippori",
-        "duration": "~20min",
-        "cost": { "amount": 210, "currency": "JPY", "approx": true },
+        "duration": "~10min",
+        "cost": { "amount": 170, "currency": "JPY", "approx": true },
         "pay": ["suica"],
         "vuelta": true,
         "note": "Y a armar la valija: mañana es el vuelo"
@@ -3253,15 +3253,15 @@
         "about": "El templo más viejo de Tokio (año 628), con la puerta Kaminarimon y su farol rojo gigante. Nakamise es la calle de puestos que lleva al templo"
       },
       {
-        "name": "teamLab Hama-rikyū (el jardín iluminado de noche)",
-        "coords": [35.66135, 139.76237],
-        "icon": "🌌",
+        "name": "UNIQLO y ABC-MART MEGA STAGE (Yodobashi Akiba, de noche)",
+        "coords": [35.69897, 139.77468],
+        "icon": "👟",
         "night": true,
-        "hours": "18:00–21:15 (última entrada 20:30) · ¥2,500 con fecha y hora · solo hasta el 24 dic",
-        "about": "Instalación temporal de teamLab al aire libre en el antiguo jardín de los shōgun: luces que reaccionan a los pinos, el estanque de agua de mar y las casas de té. Está oscuro y el piso es irregular: zapatillas y abrigo"
+        "hours": "9:30–22:00 · los dos adentro del edificio de Yodobashi Akiba",
+        "about": "Las compras de último momento sin cargar bolsas todo el día: UNIQLO y la ABC-MART más grande de la zona (MEGA STAGE, zapatillas) en el mismo edificio, a 1 min de la estación de Akihabara"
       }
     ],
-    "budget": "$127",
+    "budget": "$111",
     "isTransit": false,
     "activitiesDay": [
       { "text": "Jardín Koishikawa Kōrakuen", "price": { "amount": 300, "currency": "JPY", "approx": true } },
@@ -3271,10 +3271,10 @@
       "Reloj Citizen y figuras grandes, si todavía las querés",
       "Calle Kappabashi"
     ],
-    "activitiesNight": ["Sensō-ji iluminado", { "text": "teamLab Hama-rikyū: el jardín iluminado de noche", "price": { "amount": 2500, "currency": "JPY" } }],
+    "activitiesNight": ["Sensō-ji iluminado", "UNIQLO y ABC-MART (zapatillas) en Yodobashi Akiba, hasta las 22:00"],
     "morning": { "wake": "8:00", "leave": "8:40", "why": "Kōrakuen abre a las 9:00 y después Akihabara cuando abren las tiendas" },
     "keepOrder": true,
-    "keepOrderReason": "Kōrakuen abre a las 9:00, Akihabara de día, Asakusa a la tarde y Hama-rikyū de noche"
+    "keepOrderReason": "Kōrakuen abre a las 9:00, Akihabara de día, Asakusa a la tarde y las compras en Yodobashi Akiba de noche"
   },
   {
     "date": "2026-12-05",

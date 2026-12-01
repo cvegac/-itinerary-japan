@@ -11,12 +11,6 @@ export const NOTES: TripNotes = {
       date: "2026-11-30",
     },
     {
-      id: "teamlab-hamarikyu",
-      text: "Comprar teamLab Hama-rikyū para el 4 dic, franja de ~19:00",
-      detail: "teamlab.art/jp/e/hamarikyu: ¥2,500 adulto, con fecha y hora, no hay venta en la puerta. Se puede cambiar o cancelar. 18:00–21:15, última entrada 20:30. Llegás desde Asakusa en la Toei Asakusa Line hasta Shimbashi",
-      date: "2026-12-01",
-    },
-    {
       id: "reserva-teamlab",
       text: "Reservar teamLab Planets para el 1 dic de noche (franja ~18:30)",
       detail: "Precio dinámico, ~¥3,800 adulto. No se puede cancelar ni devolver. Última entrada 21:00; de noche se ilumina el Moss Garden",
