@@ -2939,7 +2939,7 @@
     "label": "Segunda mano en Kōenji y Nakano, y fuegos artificiales del Chichibu Yomatsuri",
     "location": "Tokio",
     "category": "Naturaleza",
-    "notes": "Cambio de hospedaje: dejá la valija en el Nagomi temprano. A la mañana, segunda mano local: Kōenji (Shirouto no Ran, reciclaje de barrio; Gonnosuke, objetos de la era Shōwa, ~10:00–20:00; ropa usada barata como PAPER MOON) y las tienditas chicas de Nakano Broadway (abren ~12:00). Volvé a Nippori para el check-in de las 15:00: la recepción del Nagomi cierra a las 23:00 y esta noche volvés pasada la medianoche. A la tarde, Chichibu Yomatsuri: uno de los 3 grandes festivales de carrozas de Japón (patrimonio de la UNESCO), con carrozas gigantes iluminadas y ~5.000 fuegos artificiales de 19:30 a 22:00 (final 21:50) desde el parque Hitsujiyama. Ida en el Laview むさし23号 (Ikebukuro 16:00 → Seibu-Chichibu 17:31): asiento reservado en Smooz (la web de Seibu), expreso ¥900 + boleto ¥800 con la Suica. Smooz no acepta débito: tarjeta de crédito a tu nombre o PayPay. La vuelta en Laview está AGOTADA (revisado el 30 nov: 21:04, 21:21, 21:34 y 22:24 llenos), así que volvés en el tren especial del festival sin reserva: 快速急行 de las 22:02, arranca en Seibu-Chichibu y va directo a Ikebukuro (23:48), solo con la Suica (¥800). Mirá los fuegos cerca de la estación y metete en la fila del andén apenas termine el final (21:50) para ir sentado. Plan B: el local de las 22:15 a Hannō y el 準急 de las 23:08 → Ikebukuro 0:03 → Nippori 0:24. Abrigate: a la noche hace ~0 °C",
+    "notes": "Cambio de hospedaje: dejá la valija en el Nagomi temprano. A la mañana, segunda mano local: Kōenji (Shirouto no Ran, reciclaje de barrio; Gonnosuke, objetos de la era Shōwa, ~10:00–20:00; ropa usada barata como PAPER MOON) y las tienditas chicas de Nakano Broadway (abren ~12:00). Volvé a Nippori para el check-in de las 15:00: la recepción del Nagomi cierra a las 23:00 y esta noche volvés pasada la medianoche. A la tarde, Chichibu Yomatsuri: uno de los 3 grandes festivales de carrozas de Japón (patrimonio de la UNESCO), con carrozas gigantes iluminadas y ~5.000 fuegos artificiales de 19:30 a 22:00 (final 21:50) desde el parque Hitsujiyama. Ida en el Laview ちちぶ25号 (Ikebukuro 16:30 → Seibu-Chichibu 17:57): asiento reservado en Smooz (la web de Seibu), expreso ¥900 + boleto ¥800 con la Suica. Smooz no acepta débito: tarjeta de crédito a tu nombre o PayPay. La vuelta en Laview está AGOTADA (revisado el 30 nov: 21:04, 21:21, 21:34 y 22:24 llenos), así que volvés en el tren especial del festival sin reserva: 快速急行 de las 22:02, arranca en Seibu-Chichibu y va directo a Ikebukuro (23:48), solo con la Suica (¥800). Mirá los fuegos cerca de la estación y metete en la fila del andén apenas termine el final (21:50) para ir sentado. Plan B: el local de las 22:15 a Hannō y el 準急 de las 23:08 → Ikebukuro 0:03 → Nippori 0:24. Abrigate: a la noche hace ~0 °C",
     "weekday": "Jue",
     "food": "Almuerzo en Kōenji; puestos del festival en Chichibu (yakisoba, amazake caliente)",
     "transport": [
@@ -2982,17 +2982,17 @@
         "duration": "~15min",
         "cost": { "amount": 180, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Llegá 15:45 al andén del Seibu"
+        "note": "Llegá 16:15 al andén del Seibu"
       },
       {
         "mode": "tren",
-        "line": "Seibu Laview むさし23号 (asiento reservado)",
+        "line": "Seibu Laview ちちぶ25号 (asiento reservado)",
         "from": "Ikebukuro",
         "to": "Seibu-Chichibu",
-        "duration": "1h31 (16:00 → 17:31)",
+        "duration": "1h27 (16:30 → 17:57)",
         "cost": { "amount": 1700, "currency": "JPY", "detail": "boleto ¥800 + expreso ¥900" },
         "pay": ["suica", "tarjeta"],
-        "note": "Expreso reservado en Smooz o en la máquina de Seibu. Plan B: ちちぶ21号 15:30 → 16:54"
+        "note": "Expreso reservado en Smooz o en la máquina de Seibu. Plan B: むさし27号 17:00 → 18:31"
       },
       {
         "mode": "tren",
@@ -3076,7 +3076,7 @@
     ],
     "activitiesNight": ["Chichibu Yomatsuri: carrozas gigantes con faroles", "Fuegos artificiales de invierno (19:30–22:00)", "Puestos de comida del festival"],
     "keepOrder": true,
-    "keepOrderReason": "Kōenji cuando abren las tiendas, Nakano Broadway desde las 12:00, check-in a las 15:00 y el Laview de las 16:00 a Chichibu",
+    "keepOrderReason": "Kōenji cuando abren las tiendas, Nakano Broadway desde las 12:00, check-in a las 15:00 y el Laview de las 16:30 a Chichibu",
     "morning": {
       "wake": "8:30",
       "leave": "9:30",
