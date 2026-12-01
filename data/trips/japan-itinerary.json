@@ -3102,7 +3102,7 @@
     "label": "Akihabara, Asakusa y teamLab en el jardín Hama-rikyū de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Suruga-ya (Honkan, Ekimae y Game-kan; lun–vie 11:00–21:00) y Mandarake quedan a pasos de Akizuki: Suruga-ya tiene más junk y mejores precios que Hard Off. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Toei Asakusa Line directo a Shimbashi (~15 min) y ~10 min a pie a teamLab Hama-rikyū: sacá la franja de ~19:00 (última entrada 20:30; ¥2,500, se puede cambiar o cancelar). Es al aire libre y oscuro: zapatillas y abrigo. La Skytree se sacó para hacer lugar a esto. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
+    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Segunda mano en Akihabara: solo Suruga-ya (Honkan, Ekimae, Game-kan, Anime-Hobby-kan y la tienda de maquetas; lun–vie 11:00–21:00), a pasos de Akizuki. Sus precios son de cadena, no de turista; las tiendas independientes de la zona se sacaron. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Toei Asakusa Line directo a Shimbashi (~15 min) y ~10 min a pie a teamLab Hama-rikyū: sacá la franja de ~19:00 (última entrada 20:30; ¥2,500, se puede cambiar o cancelar). Es al aire libre y oscuro: zapatillas y abrigo. La Skytree se sacó para hacer lugar a esto. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
     "weekday": "Vie",
     "food": "Melon pan en Asakusa; cena por Shimbashi antes o después de teamLab",
     "transport": [
@@ -3228,13 +3228,6 @@
         "about": "Cadena de segunda mano de anime: figuras, peluches y merchandising usados, en el edificio AKIBA Culture Zone"
       },
       {
-        "name": "Super Potato Akihabara (juegos retro)",
-        "coords": [35.69939, 139.77065],
-        "icon": "🕹️",
-        "hours": "11:00–20:00",
-        "about": "Tres pisos de consolas y juegos retro usados (Famicom, Super Famicom, Game Boy), con un mini arcade retro arriba"
-      },
-      {
         "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)",
         "coords": [35.69905, 139.77084],
         "icon": "🕹️",
@@ -3246,12 +3239,6 @@
         "icon": "🕹️",
         "hours": "~10:00–23:30 (confirmalo)",
         "about": "Arcade de varios pisos con juegos de ritmo como GITADORA y Taiko no Tatsujin, y cabinas de Gundam"
-      },
-      {
-        "name": "Tienda Mandarake Complex",
-        "coords": [35.70035, 139.77053],
-        "hours": "12:00–20:00",
-        "about": "Edificio negro de 8 pisos con manga, anime, juguetes y figuras de segunda mano"
       },
       {
         "name": "Calle Kappabashi (utensilios de cocina)",
@@ -3279,7 +3266,7 @@
     "activitiesDay": [
       { "text": "Jardín Koishikawa Kōrakuen", "price": { "amount": 300, "currency": "JPY", "approx": true } },
       "Batear en Spo-Dori (Tokyo Dome City), desde las 10:00",
-      "Akihabara: Akizuki, Sengoku, Yodobashi, Suruga-ya y Mandarake",
+      "Akihabara: Akizuki, Sengoku, Yodobashi y Suruga-ya",
       { "text": "Arcades: GITADORA, Taiko no Tatsujin, disparos y cabinas Gundam", "price": { "amount": 1500, "currency": "JPY", "approx": true } },
       "Reloj Citizen y figuras grandes, si todavía las querés",
       "Calle Kappabashi"
