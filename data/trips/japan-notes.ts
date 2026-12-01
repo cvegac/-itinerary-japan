@@ -11,6 +11,12 @@ export const NOTES: TripNotes = {
       date: "2026-11-30",
     },
     {
+      id: "teamlab-hamarikyu",
+      text: "Comprar teamLab Hama-rikyū para el 4 dic, franja de ~19:00",
+      detail: "teamlab.art/jp/e/hamarikyu: ¥2,500 adulto, con fecha y hora, no hay venta en la puerta. Se puede cambiar o cancelar. 18:00–21:15, última entrada 20:30. Llegás desde Asakusa en la Toei Asakusa Line hasta Shimbashi",
+      date: "2026-12-01",
+    },
+    {
       id: "reserva-teamlab",
       text: "Reservar teamLab Planets para el 1 dic de noche (franja ~18:30)",
       detail: "Precio dinámico, ~¥3,800 adulto. No se puede cancelar ni devolver. Última entrada 21:00; de noche se ilumina el Moss Garden",
@@ -389,6 +395,7 @@ export const NOTES: TripNotes = {
             "Kaminarimon a color (64 piezas) y Fushimi Inari: ¥5,258",
             "Shenlong de Dragon Ball (577 piezas): ¥7,700",
             "Grandes, como la puerta Yōmeimon de Nikkō a color: ~¥16,500",
+            "En Yodobashi (yodobashi.com, 1 dic): Going Merry, Thousand Sunny y Red Force a ¥4,950, más 10% en puntos; Saber of Xebec ¥5,500; Kaminarimon a color ¥5,280. Los barcos de One Piece salen más baratos en Yodobashi Akiba (4 dic)",
           ],
         },
         {
@@ -397,7 +404,7 @@ export const NOTES: TripNotes = {
             "Fábrica de regalos EAB01 (449 piezas): ¥8,580",
             "Tren entre cerezos AMT02 (283 piezas): ¥7,260",
             "Carrusel AMC01 (268 piezas): ¥7,150",
-            "Es una marca china que se vende en todo el mundo: antes de comprarla acá, mirá el precio online en Colombia",
+            "Es una marca china que se vende en todo el mundo. El carrusel en su web oficial de Japón cuesta ¥9,505 y en EE. UU. US$59.99: el precio de la tienda (¥7,150) es más barato. Igual mirá el precio online en Colombia",
           ],
         },
         {

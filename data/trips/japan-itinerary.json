@@ -2589,7 +2589,7 @@
     "label": "Tsukiji, Ginza, teamLab y Odaiba de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va DE NOCHE: YA RESERVADO, entrada entre las 19:00 y las 19:30 (el QR está en tu email; abre hasta las 22:00; no se puede cancelar). De noche el Moss Garden al aire libre se ilumina y las orquídeas del Floating Flower Garden huelen más. Orden de la tarde: almuerzo en Senkyaku Banrai, Yurikamome a Daiba para el atardecer (16:27) y el Gundam iluminado, vuelta a Shin-Toyosu (~15 min) para teamLab y, al salir, la Yurakucho Line de Toyosu a Yūrakuchō para las izakayas. Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día). De tu lista de Google Maps: Nissan Crossing en la esquina de Ginza 4-chome (gratis), almuerzo en Toyosu Senkyaku Banrai (a ~5 min de Shin-Toyosu), la calle retro de Daiba 1-chome y la Estatua de la Libertad antes del atardecer, y Hibiya Okuroji de camino a las izakayas de Yūrakuchō",
+    "notes": "Día de bahía: salí temprano, que Tsukiji es de mañana. teamLab Planets va DE NOCHE: YA RESERVADO, entrada entre las 19:00 y las 19:30 (el QR está en tu email; abre hasta las 22:00; no se puede cancelar). De noche el Moss Garden al aire libre se ilumina y las orquídeas del Floating Flower Garden huelen más. Orden de la tarde: Uniqlo en Ginza, 2 paradas de Ginza Line a Nihonbashi para el Pokémon Center Tokyo DX (10:30–21:00) y almorzar en el subsuelo de Takashimaya, Ginza Line a Shimbashi y Yurikamome a Daiba para el atardecer (16:27) y el Gundam iluminado, vuelta a Shin-Toyosu (~15 min) para teamLab y, al salir, la Yurakucho Line de Toyosu a Yūrakuchō para las izakayas. Opcional en Ginza: un acto de kabuki en el Kabuki-za (一幕見, ~¥1,000–2,000, se compra el mismo día). De tu lista de Google Maps: Nissan Crossing en la esquina de Ginza 4-chome (gratis), la calle retro de Daiba 1-chome y la Estatua de la Libertad antes del atardecer, y Hibiya Okuroji de camino a las izakayas de Yūrakuchō",
     "weekday": "Mar",
     "food": "Sushi de desayuno en Tsukiji; yakitori y cerveza bajo las vías en Yūrakuchō",
     "transport": [
@@ -2606,24 +2606,24 @@
       },
       {
         "mode": "metro",
-        "line": "Metro Yurakucho Line + Yurikamome (cambio en Toyosu)",
+        "line": "Metro Ginza Line",
         "from": "Ginza",
-        "to": "Shin-Toyosu",
-        "duration": "~20min",
-        "cost": { "amount": 400, "currency": "JPY", "approx": true },
+        "to": "Nihonbashi",
+        "duration": "~4min",
+        "cost": { "amount": 180, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Almuerzo en Senkyaku Banrai, a ~5 min de Shin-Toyosu",
-        "via": ["Toyosu"]
+        "note": "2 paradas. Takashimaya está pegado a la estación"
       },
       {
-        "mode": "tren",
-        "line": "Yurikamome",
-        "from": "Shin-Toyosu",
+        "mode": "metro",
+        "line": "Metro Ginza Line + Yurikamome (cambio en Shimbashi)",
+        "from": "Nihonbashi",
         "to": "Daiba",
-        "duration": "~15min",
-        "cost": { "amount": 340, "currency": "JPY", "approx": true },
+        "via": ["Shimbashi"],
+        "duration": "~30min",
+        "cost": { "amount": 520, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Sentate adelante: el tren no tiene conductor y ves la bahía"
+        "note": "Salí ~14:35. Sentate adelante en el Yurikamome: no tiene conductor y cruza el Rainbow Bridge"
       },
       {
         "mode": "tren",
@@ -2699,10 +2699,11 @@
         "about": "Showroom de Nissan en la esquina principal de Ginza: autos nuevos y concept cars, entrada gratis"
       },
       {
-        "name": "Toyosu Senkyaku Banrai (patio de comidas estilo Edo)",
-        "coords": [35.64573, 139.78364],
-        "icon": "🍱",
-        "about": "Patio de comidas (2024) al lado del mercado de Toyosu, armado como una calle de la época Edo"
+        "name": "Pokémon Center Tokyo DX (Takashimaya Nihonbashi)",
+        "coords": [35.6815, 139.7738],
+        "icon": "🎮",
+        "hours": "10:30–21:00 · edificio este (東館) de Takashimaya",
+        "about": "Uno de los Pokémon Center más grandes de Tokio, con el Pokémon Café al lado (ese necesita reserva). En el subsuelo de Takashimaya está el depachika, el patio de comidas gourmet de los grandes almacenes: ahí almorzás"
       },
       {
         "name": "Daiba 1-chome: calle retro de la era Shōwa (DECKS)",
@@ -2751,14 +2752,14 @@
         "about": "Callejón de izakayas bajo las vías en Yūrakuchō, con comida de distintas regiones: ruidoso y lleno de oficinistas"
       }
     ],
-    "budget": "$133",
+    "budget": "$127",
     "isTransit": false,
     "activitiesDay": [
       "Desayuno de sushi y tamagoyaki en Tsukiji",
-      { "text": "Jardín Hama-rikyū y té matcha en la casa de té", "price": { "amount": 1100, "currency": "JPY", "approx": true } },
+      { "text": "Jardín Hama-rikyū", "price": { "amount": 300, "currency": "JPY", "approx": true } },
       "Ropa en Ginza: Uniqlo (12 pisos), GU y Muji; papelería Itoya",
       "Nissan Crossing en Ginza",
-      "Almuerzo en Toyosu Senkyaku Banrai"
+      "Pokémon Center Tokyo DX y almuerzo en el subsuelo de Takashimaya (Nihonbashi)"
     ],
     "activitiesNight": [
       "Daiba 1-chome (calle retro) y la Estatua de la Libertad",
@@ -2881,6 +2882,13 @@
         "about": "Tienda a 2 min de la estación Harajuku donde comprás la valija de 23 kg, a la pasada, y te la llevás directo al alojamiento"
       },
       {
+        "name": "Kinji Harajuku (ropa usada barata)",
+        "coords": [35.6692, 139.70607],
+        "icon": "♻️",
+        "hours": "11:00–20:00 · subsuelo del YM Square",
+        "about": "Tienda grande de ropa usada a 1 min del outlet de la valija: ropa común, vintage y hasta kimonos usados, con mucho por debajo de ¥2,000"
+      },
+      {
         "name": "Cementerio de Yanaka (avenida de árboles y gatos)",
         "coords": [35.72475, 139.77084],
         "icon": "🍂",
@@ -2906,6 +2914,13 @@
         "coords": [35.71214, 139.7711],
         "icon": "⛩️",
         "about": "Templo octogonal en una isla del estanque Shinobazu, dedicado a Benten, la diosa de la música y la fortuna"
+      },
+      {
+        "name": "Yumeoriya 3 (tienda asociada a Suruga-ya, Okachimachi)",
+        "coords": [35.70388, 139.77364],
+        "icon": "♻️",
+        "hours": "Confirmá el horario: de noche puede estar cerrada",
+        "about": "Tienda de segunda mano de la red de Suruga-ya entre Ueno y Okachimachi: figuras, juegos y hobby. Solo si llegás antes de que cierre"
       },
       {
         "name": "Ameyoko",
@@ -3043,12 +3058,18 @@
         "about": "Tienda de objetos viejos de la era Shōwa (1926–1989): juguetes, carteles, vajilla y curiosidades"
       },
       {
+        "name": "PAPER MOON (ropa vintage, Kōenji)",
+        "coords": [35.70385, 139.64824],
+        "icon": "♻️",
+        "about": "Tienda de ropa vintage al lado de la calle comercial Pal, en el sur de Kōenji. La zona está llena de tiendas de ropa usada: Slat, a 5 min por Pal, es de las baratas"
+      },
+      {
         "name": "Nakano Broadway (Mandarake y tienditas chicas)",
         "coords": [35.70924, 139.66569],
         "icon": "🤓",
         "byTransit": true,
         "hours": "Tiendas ~12:00–20:00",
-        "about": "Galería de 1966 con cientos de tiendas otaku: Mandarake en varios pisos, figuras, relojes y cosas retro"
+        "about": "Galería de 1966 con cientos de tiendas otaku: Mandarake en varios pisos, Lashinbang (らしんばん), figuras, relojes y cosas retro, todo usado"
       },
       {
         "name": "Santuario Chichibu: carrozas del Yomatsuri",
@@ -3085,12 +3106,12 @@
   },
   {
     "date": "2026-12-04",
-    "label": "Akihabara electrónica, Asakusa y la Skytree de noche",
+    "label": "Akihabara, Asakusa y teamLab en el jardín Hama-rikyū de noche",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Suruga-ya (Honkan, Ekimae y Game-kan; lun–vie 11:00–21:00) y Mandarake quedan a pasos de Akizuki: Suruga-ya tiene más junk y mejores precios que Hard Off. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, 20 min a pie por el río a la Skytree. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
+    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Suruga-ya (Honkan, Ekimae y Game-kan; lun–vie 11:00–21:00) y Mandarake quedan a pasos de Akizuki: Suruga-ya tiene más junk y mejores precios que Hard Off. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Toei Asakusa Line directo a Shimbashi (~15 min) y ~10 min a pie a teamLab Hama-rikyū: sacá la franja de ~19:00 (última entrada 20:30; ¥2,500, se puede cambiar o cancelar). Es al aire libre y oscuro: zapatillas y abrigo. La Skytree se sacó para hacer lugar a esto. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
     "weekday": "Vie",
-    "food": "Melon pan en Asakusa; cena en Solamachi",
+    "food": "Melon pan en Asakusa; cena por Shimbashi antes o después de teamLab",
     "transport": [
       {
         "mode": "tren",
@@ -3123,14 +3144,25 @@
         "note": "Kappabashi queda a 5 min de Tawaramachi"
       },
       {
-        "mode": "tren",
-        "line": "Keisei / Toei Asakusa Line",
-        "from": "Oshiage",
-        "to": "Nippori",
-        "duration": "~25min",
-        "cost": { "amount": 300, "currency": "JPY", "approx": true },
+        "mode": "metro",
+        "line": "Toei Asakusa Line",
+        "from": "Asakusa",
+        "to": "Shimbashi",
+        "duration": "~15min",
+        "cost": { "amount": 220, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "vuelta": true
+        "note": "Directo, sin cambios. De Shimbashi al jardín son ~10 min a pie (entrada por el lado de Shiodome)"
+      },
+      {
+        "mode": "tren",
+        "line": "JR Yamanote o Keihin-Tohoku",
+        "from": "Shimbashi",
+        "to": "Nippori",
+        "duration": "~20min",
+        "cost": { "amount": 210, "currency": "JPY", "approx": true },
+        "pay": ["suica"],
+        "vuelta": true,
+        "note": "Y a armar la valija: mañana es el vuelo"
       }
     ],
     "accommodation": "Nagomi Hotel Nippori (habitación japonesa con futón, baño privado)",
@@ -3175,11 +3207,39 @@
         "about": "Componentes electrónicos en varios pisos: cables, conectores, herramientas y módulos"
       },
       {
+        "name": "Akihabara Saishū Shobunjō (秋葉原最終処分場, junk de electrónica)",
+        "coords": [35.69868, 139.77086],
+        "icon": "🗑️",
+        "hours": "Subsuelo (B1) del Tokyo Radio Department Store (東京ラジオデパート)",
+        "about": "«El vertedero final de Akihabara»: junk de la vieja escuela en canastos, piezas de PC, computadoras rotas y cosas que nadie sabe para qué sirven, desde ¥100. Clasifica por estado: 酷 (terrible), 悲 (triste), 喜 (alegría). Junk = sin garantía"
+      },
+      {
         "name": "Suruga-ya Akihabara Honkan (también Ekimae y Game-kan)",
         "coords": [35.70156, 139.77183],
         "icon": "♻️",
         "hours": "Lun–vie 11:00–21:00",
         "about": "Cadena japonesa de segunda mano: juegos, consolas retro, anime y figuras. El Honkan es el edificio principal"
+      },
+      {
+        "name": "Suruga-ya Anime-Hobby-kan (figuras y kits)",
+        "coords": [35.70152, 139.77177],
+        "icon": "♻️",
+        "hours": "Lun–vie 11:00–21:00",
+        "about": "El edificio de Suruga-ya dedicado a figuras, kits y hobby, 4 pisos: el mejor para buscar kits y rompecabezas sin abrir (未開封)"
+      },
+      {
+        "name": "Lashinbang Akihabara Shinkan (らしんばん)",
+        "coords": [35.69964, 139.77029],
+        "icon": "♻️",
+        "hours": "11:00–21:00",
+        "about": "Cadena de segunda mano de anime: figuras, peluches y merchandising usados, en el edificio AKIBA Culture Zone"
+      },
+      {
+        "name": "Super Potato Akihabara (juegos retro)",
+        "coords": [35.69939, 139.77065],
+        "icon": "🕹️",
+        "hours": "11:00–20:00",
+        "about": "Tres pisos de consolas y juegos retro usados (Famicom, Super Famicom, Game Boy), con un mini arcade retro arriba"
       },
       {
         "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)",
@@ -3213,14 +3273,15 @@
         "about": "El templo más viejo de Tokio (año 628), con la puerta Kaminarimon y su farol rojo gigante. Nakamise es la calle de puestos que lleva al templo"
       },
       {
-        "name": "Tokyo Skytree y Solamachi (Pokémon Center, Kirby Café)",
-        "coords": [35.71006, 139.8107],
-        "icon": "🗼",
-        "hours": "Mirador 10:00–22:00 (última entrada 21:00) · Solamachi 10:00–21:00",
-        "about": "La torre más alta de Japón (634 m), con el mirador a 350 m. Abajo, el shopping Solamachi con el Pokémon Center y el Kirby Café"
+        "name": "teamLab Hama-rikyū (el jardín iluminado de noche)",
+        "coords": [35.66135, 139.76237],
+        "icon": "🌌",
+        "night": true,
+        "hours": "18:00–21:15 (última entrada 20:30) · ¥2,500 con fecha y hora · solo hasta el 24 dic",
+        "about": "Instalación temporal de teamLab al aire libre en el antiguo jardín de los shōgun: luces que reaccionan a los pinos, el estanque de agua de mar y las casas de té. Está oscuro y el piso es irregular: zapatillas y abrigo"
       }
     ],
-    "budget": "$110",
+    "budget": "$127",
     "isTransit": false,
     "activitiesDay": [
       { "text": "Jardín Koishikawa Kōrakuen", "price": { "amount": 300, "currency": "JPY", "approx": true } },
@@ -3230,10 +3291,10 @@
       "Reloj Citizen y figuras grandes, si todavía las querés",
       "Calle Kappabashi"
     ],
-    "activitiesNight": ["Sensō-ji iluminado", "Paseo por el río Sumida", "Tokyo Skytree y Solamachi (Pokémon Center, Kirby Café)"],
+    "activitiesNight": ["Sensō-ji iluminado", { "text": "teamLab Hama-rikyū: el jardín iluminado de noche", "price": { "amount": 2500, "currency": "JPY" } }],
     "morning": { "wake": "8:00", "leave": "8:40", "why": "Kōrakuen abre a las 9:00 y después Akihabara cuando abren las tiendas" },
     "keepOrder": true,
-    "keepOrderReason": "Kōrakuen abre a las 9:00, Akihabara de día y Asakusa de noche"
+    "keepOrderReason": "Kōrakuen abre a las 9:00, Akihabara de día, Asakusa a la tarde y Hama-rikyū de noche"
   },
   {
     "date": "2026-12-05",
