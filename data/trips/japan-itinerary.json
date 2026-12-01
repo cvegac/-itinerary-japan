@@ -2992,7 +2992,7 @@
         "duration": "1h27 (16:30 → 17:57)",
         "cost": { "amount": 1700, "currency": "JPY", "detail": "boleto ¥800 + expreso ¥900" },
         "pay": ["suica", "tarjeta"],
-        "note": "Expreso reservado en Smooz o en la máquina de Seibu. Plan B: むさし27号 17:00 → 18:31"
+        "note": "YA RESERVADO en Smooz: el QR está en tu email. Mostralo en el molinete del expreso"
       },
       {
         "mode": "tren",
