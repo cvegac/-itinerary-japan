@@ -57,7 +57,6 @@ async function dayRoutes(day, start) {
   const night = pois.flatMap((p, i) => (p.night ? [i] : []));
   // Ida y vuelta: al hospedaje, o a la estación (primer lugar) en las excursiones
   const rules = { night, roundTrip: true, ...(excursion ? { fixedFirst: 0 } : {}) };
-  const best = plan.bestOrder(pois.length, cost, rules);
 
   // Costo de un orden con las mismas reglas de inicio y de vuelta
   const orderCost = (order) => {
@@ -70,6 +69,9 @@ async function dayRoutes(day, start) {
   };
   const identity = pois.map((_, i) => i);
   const originalCost = orderCost(identity);
+  // bestOrder prueba todas las permutaciones (n!): con 16 lugares no termina nunca.
+  // Si el día fija su orden, no hace falta buscar el óptimo.
+  const best = day.keepOrder ? { order: identity, cost: originalCost } : plan.bestOrder(pois.length, cost, rules);
   // El óptimo solo si el día no pide su orden y ahorra al menos 10 minutos
   const order = plan.chooseOrder(day, best, originalCost, pois.length);
 

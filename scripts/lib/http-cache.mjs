@@ -42,7 +42,8 @@ const OSRM = "https://routing.openstreetmap.de";
 /** path: "/routed-foot/route/v1/driving/…" (perfiles routed-foot, routed-bike, routed-car) */
 export function osrm(path) {
   return cachedJson("osrm", path, async () => {
-    const res = await fetch(`${OSRM}${path}`, { headers: { "User-Agent": UA } });
+    // Sin timeout, una conexión colgada frena el script para siempre
+    const res = await fetch(`${OSRM}${path}`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
     if (!res.ok) return null;
     const json = await res.json();
     return json.code === "Ok" ? json : null;
@@ -60,6 +61,7 @@ export function overpass(query) {
         method: "POST",
         body: "data=" + encodeURIComponent(query),
         headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" },
+        signal: AbortSignal.timeout(90_000),
       });
       if (!res.ok) return null;
       return JSON.parse(await res.text());
