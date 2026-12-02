@@ -20,7 +20,7 @@ export const NOTES: TripNotes = {
       id: "akiba-electronica",
       text: "Electrónica en Akihabara: Akizuki, Sengoku, Marutsu y aitendo",
       detail: "秋月電子 (kits propios de ¥200–3,000 y módulos 「AE-」), 千石電商 (componentes, conectores, herramientas), マルツ y aitendo (módulos y pantallas baratos); Tokyo Radio Department y Radio Center para cables y conectores. Vale la pena: herramientas (Hozan, Engineer, Vessel), puntas Hakko, componentes Omron/Panasonic/Alps y los kits. Voltaje: solo lo que diga 「AC100-240V」. Lo que diga 「AC100V」 (Hakko FX-888D/FX-600/FX-951, goot PX) necesita un transformador 120→100 V en Colombia: mejor comprar allá la versión de 120 V. Sin problema: cautines USB-C PD (Pinecil, TS101) o a pilas (Hakko FX-901). Hard Off Akihabara 1号店 y Hobby Off quedan ahí mismo",
-      date: "2026-12-04",
+      date: "2026-12-02",
     },
     {
       id: "banda-xiaomi",
@@ -38,7 +38,7 @@ export const NOTES: TripNotes = {
       id: "figuras-grandes",
       text: "Figuras grandes (Grandista, Maximatic), si todavía las querés",
       detail: "Al final del viaje, para no cargarlas en la mochila",
-      date: "2026-12-04",
+      date: "2026-12-02",
     },
     {
       id: "spring-confirmacion",
@@ -310,7 +310,7 @@ export const NOTES: TripNotes = {
             "NO: la ropa del viaje, la comida que vas a comer y todo lo que vas a abrir o usar acá. Lo usado en Japón no tiene devolución: pagalo como una compra normal",
             "La aduana revisa cada ticket completo: si de un ticket falta un producto, se pierde la devolución de TODO ese ticket. Por eso, en la misma tienda hacé dos compras separadas: una normal con lo que vas a usar y otra sin impuesto con lo que vas a llevar cerrado",
             "Concentrá los regalos en pocas tiendas grandes (Don Quijote, Uniqlo, Bic Camera, Loft) para pasar los ¥5,000 de una vez",
-            "Lo más cómodo es comprar los regalos al final, en Tokio (30 nov – 4 dic: Shibuya el 3, Akihabara y Ginza el 4): no los cargás 5 semanas y no se te arruinan en la mochila",
+            "Lo más cómodo es comprar los regalos al final, en Tokio (30 nov – 4 dic: Akihabara el 2, Kappabashi y Asakusa el 4): no los cargás 5 semanas y no se te arruinan en la mochila",
           ],
         },
         {

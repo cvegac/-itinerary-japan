@@ -2775,12 +2775,12 @@
   },
   {
     "date": "2026-12-02",
-    "label": "Meiji Jingū, Shinjuku Gyoen, atardecer en Yanaka y Rikugien iluminado",
+    "label": "Meiji Jingū, Akihabara de tarde, Rikugien iluminado y la valija",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Se sacó el día de Hard Off en Chiba: en Hard Off y Book Off hay poco junk y precios de turista. La segunda mano local va mañana a la mañana, antes del Chichibu Yomatsuri. Meiji Jingū temprano, cuando está tranquilo, y Shinjuku Gyoen desde las 9:00 (cierra los lunes, hoy abre). A la tarde, de vuelta a Nippori para la calle Yanaka Ginza y el atardecer en la escalera Yūyake Dandan (16:28). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). Entre las 17:00 y las 18:00 cierran el jardín, así que no vayas antes. La valija se compra a la noche, sin cargarla todo el día: después de Ameyoko, Ginza Line de Ueno a Asakusa (~5 min) y GINZA KAREN Asakusa (enfrente de la salida 6, hasta las 22:00). Es especializada y más barata que el outlet de Harajuku (ahí las de policarbonato de lista ¥35.800 + impuesto). Plan B si se hace tarde: GINZA KAREN Nihonbashi, la tienda principal, al lado de la estación Ningyōchō (línea Hibiya), abierta hasta la 1:00. De Shinjuku Gyoen se vuelve directo a Nippori para el atardecer. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), ~70–90 L (una de 24\" de 137 cm y 4,4 kg sirve), ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija. De Nippori a Yanaka Ginza, entrá caminando por el cementerio de Yanaka (avenida de árboles otoñales, muchos gatos). Antes de Ameyoko, el templo Benten-dō en el estanque Shinobazu de Ueno, de noche",
+    "notes": "Cambio sobre la marcha: Shinjuku Gyoen y el atardecer en Yanaka se sacaron, y la tarde es en Akihabara (se adelantó del 4 dic, que queda libre para los cuchillos en Kappabashi). En Akihabara todo queda a menos de 5 min a pie: Suruga-ya Honkan (también Ekimae y Game-kan; el Anime-Hobby-kan ya lo conocés, está al lado; lun–vie 11:00–21:00), Taito Station, Lashinbang, Akizuki y Sengoku (componentes, uno al lado del otro) y el junk del subsuelo (B1) del Tokyo Radio Department Store. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Salí de Akihabara ~17:30: JR Yamanote a Komagome (~15 min). Rikugien va de noche: visita especial con los arces iluminados del 25 nov al 6 dic (18:00–20:30, última entrada 19:30, ¥1.200 en ventanilla solo efectivo o ¥1.000 comprando antes online). No llegues antes de las 18:00: entre las 17:00 y las 18:00 cierran el jardín. Después, Okachimachi: el templo Benten-dō en el estanque Shinobazu de Ueno, de noche, y Ameyoko cortito. La valija se compra a la noche, después de Rikugien, para no cargarla: Ginza Line de Ueno a Asakusa (~5 min) y GINZA KAREN Asakusa (enfrente de la salida 6, hasta las 22:00). Es especializada y más barata que el outlet de Harajuku (ahí las de policarbonato de lista ¥35.800 + impuesto). Plan B si se hace tarde: GINZA KAREN Nihonbashi, la tienda principal, al lado de la estación Ningyōchō (línea Hibiya), abierta hasta la 1:00. Medila con ruedas: alto + ancho + profundidad ≤ 158 cm (la 28\" puede pasarse), ~70–90 L (una de 24\" de 137 cm y 4,4 kg sirve), ≤ 4,5 kg vacía y mejor de ポリカーボネート100% que de ABS; si es ABS, cinturón de maleta. Comprá también una balanza de valija",
     "weekday": "Mié",
-    "food": "Almuerzo en Shinjuku; izakaya en Ueno o Asakusa a la noche",
+    "food": "Almuerzo por Akihabara; izakaya en Ueno o Asakusa a la noche",
     "transport": [
       {
         "mode": "tren",
@@ -2796,31 +2796,21 @@
         "mode": "tren",
         "line": "JR Yamanote",
         "from": "Harajuku",
-        "to": "Shinjuku",
-        "duration": "~5min",
-        "cost": { "amount": 150, "currency": "JPY", "approx": true },
-        "pay": ["suica"],
-        "note": "Shinjuku Gyoen abre a las 9:00 (puerta Shinjuku, 10 min a pie)"
-      },
-      {
-        "mode": "tren",
-        "line": "JR Yamanote",
-        "from": "Shinjuku",
-        "to": "Nippori",
-        "duration": "~20min",
+        "to": "Akihabara",
+        "duration": "~30min",
         "cost": { "amount": 210, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Salí de Shinjuku Gyoen ~15:00 directo a Yanaka para el atardecer (16:28)"
+        "note": "Shinjuku Gyoen y Yanaka se sacaron: la tarde es en Akihabara"
       },
       {
         "mode": "tren",
         "line": "JR Yamanote",
-        "from": "Nippori",
+        "from": "Akihabara",
         "to": "Komagome (Rikugien)",
-        "duration": "~5min",
+        "duration": "~15min",
         "cost": { "amount": 170, "currency": "JPY", "approx": true },
         "pay": ["suica"],
-        "note": "Después del atardecer en Yanaka, para entrar a las 18:00"
+        "note": "Salí de Akihabara ~17:30: Rikugien abre a las 18:00"
       },
       {
         "mode": "tren",
@@ -2869,23 +2859,51 @@
         "about": "Santuario de 1920 dedicado al emperador Meiji, dentro de un bosque de 70 hectáreas plantado a mano. El torii de madera de la entrada mide 12 m"
       },
       {
-        "name": "Jardín Shinjuku Gyoen (arces y ginkgos)",
-        "coords": [35.68507, 139.70955],
-        "hours": "9:00–16:30 (entrada hasta 16:00) · lunes cerrado",
-        "about": "Antiguo jardín imperial con tres estilos (japonés, inglés y francés); a principios de diciembre tiene arces rojos y ginkgos amarillos"
+        "name": "Suruga-ya Akihabara Honkan (también Ekimae y Game-kan)",
+        "coords": [35.70156, 139.77183],
+        "icon": "♻️",
+        "hours": "Lun–vie 11:00–21:00",
+        "about": "Cadena japonesa de segunda mano: juegos, consolas retro, anime y figuras. El Honkan es el edificio principal. El Anime-Hobby-kan (figuras y kits) está al lado"
       },
       {
-        "name": "Cementerio de Yanaka (avenida de árboles y gatos)",
-        "coords": [35.72475, 139.77084],
-        "icon": "🍂",
-        "about": "Cementerio enorme y tranquilo con una avenida de árboles, gatos callejeros y la tumba del último shōgun, Tokugawa Yoshinobu"
+        "name": "Taito Station Akihabara (GITADORA, Taiko, cabinas Gundam)",
+        "coords": [35.70024, 139.77174],
+        "icon": "🕹️",
+        "hours": "~10:00–23:30 (confirmalo)",
+        "about": "Arcade de varios pisos con juegos de ritmo como GITADORA y Taiko no Tatsujin, y cabinas de Gundam"
       },
       {
-        "name": "Escalera Yūyake Dandan y calle Yanaka Ginza",
-        "coords": [35.72765, 139.76717],
-        "byTransit": true,
-        "hours": "Atardecer 16:28; las tiendas cierran ~18:00",
-        "about": "La «escalera del atardecer», que baja a Yanaka Ginza: una calle comercial de posguerra con croquetas, dulces caseros y gatos"
+        "name": "Lashinbang Akihabara Shinkan (らしんばん)",
+        "coords": [35.69964, 139.77029],
+        "icon": "♻️",
+        "hours": "11:00–21:00",
+        "about": "Cadena de segunda mano de anime: figuras, peluches y merchandising usados, en el edificio AKIBA Culture Zone"
+      },
+      {
+        "name": "Akizuki Denshi (秋月電子通商)",
+        "coords": [35.69935, 139.76981],
+        "icon": "🔌",
+        "hours": "Abre ~11:00 (confirmalo)",
+        "about": "Tiendita mítica de componentes electrónicos: kits, Arduino, sensores y LEDs, muy baratos"
+      },
+      {
+        "name": "Sengoku Densho (千石電商)",
+        "coords": [35.69933, 139.77022],
+        "icon": "🔌",
+        "about": "Componentes electrónicos en varios pisos: cables, conectores, herramientas y módulos"
+      },
+      {
+        "name": "Akihabara Saishū Shobunjō (秋葉原最終処分場, junk de electrónica)",
+        "coords": [35.69868, 139.77086],
+        "icon": "🗑️",
+        "hours": "Subsuelo (B1) del Tokyo Radio Department Store (東京ラジオデパート)",
+        "about": "«El vertedero final de Akihabara»: junk de la vieja escuela en canastos, piezas de PC, computadoras rotas y cosas que nadie sabe para qué sirven, desde ¥100. Clasifica por estado: 酷 (terrible), 悲 (triste), 喜 (alegría). Junk = sin garantía"
+      },
+      {
+        "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)",
+        "coords": [35.69905, 139.77084],
+        "icon": "🕹️",
+        "about": "Arcades de varios pisos: GiGO (la ex-SEGA) con grúas y juegos de ritmo; Taito HEY con shoot 'em ups y retro"
       },
       {
         "name": "Jardín Rikugien (iluminado de noche)",
@@ -2902,13 +2920,6 @@
         "about": "Templo octogonal en una isla del estanque Shinobazu, dedicado a Benten, la diosa de la música y la fortuna"
       },
       {
-        "name": "Yumeoriya 3 (tienda asociada a Suruga-ya, Okachimachi)",
-        "coords": [35.70388, 139.77364],
-        "icon": "♻️",
-        "hours": "Confirmá el horario: de noche puede estar cerrada",
-        "about": "Tienda de segunda mano de la red de Suruga-ya entre Ueno y Okachimachi: figuras, juegos y hobby. Solo si llegás antes de que cierre"
-      },
-      {
         "name": "Ameyoko",
         "coords": [35.71002, 139.77454],
         "about": "Calle-mercado bajo las vías entre Ueno y Okachimachi: ropa, dulces y frutas baratas. Nació como mercado negro de posguerra"
@@ -2922,17 +2933,16 @@
         "about": "Tienda especializada en valijas en la galería Shin-Nakamise, enfrente de la salida 6 de la estación Asakusa. Más barata que el outlet de Harajuku (~¥7.000–21.000 con impuesto)"
       }
     ],
-    "budget": "$108",
+    "budget": "$114",
     "isTransit": false,
     "activitiesDay": [
       "Santuario Meiji Jingū y su bosque",
-      { "text": "Jardín Shinjuku Gyoen", "price": { "amount": 500, "currency": "JPY", "approx": true } },
-      "Almuerzo en Shinjuku",
-      "Cementerio de Yanaka caminando",
-      "Calle Yanaka Ginza y sus tienditas"
+      "Suruga-ya Akihabara: Honkan, Ekimae y Game-kan",
+      "Lashinbang: figuras y anime de segunda mano",
+      "Electrónica: Akizuki, Sengoku y el junk del subsuelo de la Radio Department",
+      { "text": "Arcades: GITADORA, Taiko no Tatsujin, disparos y cabinas Gundam", "price": { "amount": 1500, "currency": "JPY", "approx": true } }
     ],
     "activitiesNight": [
-      "Atardecer en la escalera Yūyake Dandan",
       { "text": "Rikugien iluminado: arces de noche", "price": { "amount": 1200, "currency": "JPY" } },
       "Benten-dō del estanque Shinobazu",
       "Ameyoko: puestos y ropa outdoor (mont-bell, Art Sports)",
@@ -2940,7 +2950,7 @@
       "Izakaya en Ueno"
     ],
     "keepOrder": true,
-    "keepOrderReason": "Meiji Jingū y Shinjuku Gyoen de mañana, Yanaka al atardecer, Rikugien iluminado desde las 18:00 y la valija en Asakusa antes de las 22:00",
+    "keepOrderReason": "Meiji Jingū de mañana, Akihabara de tarde, Rikugien iluminado desde las 18:00 y la valija en Asakusa antes de las 22:00",
     "morning": { "wake": "7:30", "leave": "8:15", "why": "Meiji Jingū temprano, que es cuando está tranquilo, y Shinjuku Gyoen cuando abre a las 9:00" }
   },
   {
@@ -3100,10 +3110,10 @@
   },
   {
     "date": "2026-12-04",
-    "label": "Akihabara, Asakusa y compras de último momento (Uniqlo y ABC-MART)",
+    "label": "Kōrakuen, bateo, cuchillos en Kappabashi, Asakusa y compras de último momento (Uniqlo y ABC-MART)",
     "location": "Tokio",
     "category": "Ciudad",
-    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Segunda mano en Akihabara: solo Suruga-ya (Honkan, Ekimae, Game-kan, Anime-Hobby-kan y la tienda de maquetas; lun–vie 11:00–21:00), a pasos de Akizuki. Sus precios son de cadena, no de turista; las tiendas independientes de la zona se sacaron. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Ginza Line de vuelta hasta Suehirochō (~10 min) y a Yodobashi Akiba para las compras de último momento: UNIQLO y ABC-MART MEGA STAGE (zapatillas) están adentro del mismo edificio y abren hasta las 22:00. Así no cargás bolsas todo el día. teamLab Hama-rikyū se sacó: no alcanzaba. Mañana el vuelo: armá la maleta esta noche. Arcades de Akihabara (los de experiencia, no grúas): GiGO tiene varios edificios y Taito Station abre hasta tarde. Buscá GITADORA (guitarra y batería), Taiko no Tatsujin, maimai y Sound Voltex, juegos de disparos, Mario Kart Arcade y las cabinas de Gundam (Senjō no Kizuna). En Taito HEY están los retro. Casi todo cuesta ¥100–200 la partida. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
+    "notes": "Último día completo: las compras de electrónica y el reloj quedan para hoy (ver tareas del 4 dic). Suruga-ya, Lashinbang, las tiendas de electrónica (Akizuki, Sengoku y el junk) y los arcades se adelantaron al 2 dic. Hoy en Akihabara queda Yodobashi y Kitamura Camera de día. Cuchillos en Kappabashi antes de Asakusa: las tiendas cierran ~17:00, van en la valija facturada (nunca en cabina) y con el pasaporte pedí tax-free si pasa de ¥5.000. Asakusa de tarde y noche: Nakamise cierra ~19:00 pero el templo iluminado es lo mejor. De ahí, Ginza Line de vuelta hasta Suehirochō (~10 min) y a Yodobashi Akiba para las compras de último momento: UNIQLO y ABC-MART MEGA STAGE (zapatillas) están adentro del mismo edificio y abren hasta las 22:00. Así no cargás bolsas todo el día. teamLab Hama-rikyū se sacó: no alcanzaba. Mañana el vuelo: armá la maleta esta noche. Bateo: del jardín Koishikawa Kōrakuen caminás ~10 min a Spo-Dori, en el 3.er piso del Yellow Building de Tokyo Dome City (bateo 10:00–22:00). Se paga con fichas de una máquina; elegí la jaula de velocidad más baja (~70–80 km/h) para empezar. Después, de Suidōbashi a Akihabara son 2 paradas. Plan B: Shinjuku Batting Center en Kabukichō, abierto de 10:00 a 4:00",
     "weekday": "Vie",
     "food": "Melon pan en Asakusa; cena por Akihabara a la noche",
     "transport": [
@@ -3188,64 +3198,10 @@
         "about": "Megatienda de electrónica de varios pisos al lado de la estación; Kitamura Camera vende cámaras y lentes usados"
       },
       {
-        "name": "Akizuki Denshi (秋月電子通商)",
-        "coords": [35.69935, 139.76981],
-        "icon": "🔌",
-        "hours": "Abre ~11:00 (confirmalo)",
-        "about": "Tiendita mítica de componentes electrónicos: kits, Arduino, sensores y LEDs, muy baratos"
-      },
-      {
-        "name": "Sengoku Densho (千石電商)",
-        "coords": [35.69933, 139.77022],
-        "icon": "🔌",
-        "about": "Componentes electrónicos en varios pisos: cables, conectores, herramientas y módulos"
-      },
-      {
-        "name": "Akihabara Saishū Shobunjō (秋葉原最終処分場, junk de electrónica)",
-        "coords": [35.69868, 139.77086],
-        "icon": "🗑️",
-        "hours": "Subsuelo (B1) del Tokyo Radio Department Store (東京ラジオデパート)",
-        "about": "«El vertedero final de Akihabara»: junk de la vieja escuela en canastos, piezas de PC, computadoras rotas y cosas que nadie sabe para qué sirven, desde ¥100. Clasifica por estado: 酷 (terrible), 悲 (triste), 喜 (alegría). Junk = sin garantía"
-      },
-      {
-        "name": "Suruga-ya Akihabara Honkan (también Ekimae y Game-kan)",
-        "coords": [35.70156, 139.77183],
-        "icon": "♻️",
-        "hours": "Lun–vie 11:00–21:00",
-        "about": "Cadena japonesa de segunda mano: juegos, consolas retro, anime y figuras. El Honkan es el edificio principal"
-      },
-      {
-        "name": "Suruga-ya Anime-Hobby-kan (figuras y kits)",
-        "coords": [35.70152, 139.77177],
-        "icon": "♻️",
-        "hours": "Lun–vie 11:00–21:00",
-        "about": "El edificio de Suruga-ya dedicado a figuras, kits y hobby, 4 pisos: el mejor para buscar kits y rompecabezas sin abrir (未開封)"
-      },
-      {
-        "name": "Lashinbang Akihabara Shinkan (らしんばん)",
-        "coords": [35.69964, 139.77029],
-        "icon": "♻️",
-        "hours": "11:00–21:00",
-        "about": "Cadena de segunda mano de anime: figuras, peluches y merchandising usados, en el edificio AKIBA Culture Zone"
-      },
-      {
-        "name": "Arcades GiGO y Taito HEY (ritmo, disparos y retro)",
-        "coords": [35.69905, 139.77084],
-        "icon": "🕹️",
-        "about": "Arcades de varios pisos: GiGO (la ex-SEGA) con grúas y juegos de ritmo; Taito HEY con shoot 'em ups y retro"
-      },
-      {
-        "name": "Taito Station Akihabara (GITADORA, Taiko, cabinas Gundam)",
-        "coords": [35.70024, 139.77174],
-        "icon": "🕹️",
-        "hours": "~10:00–23:30 (confirmalo)",
-        "about": "Arcade de varios pisos con juegos de ritmo como GITADORA y Taiko no Tatsujin, y cabinas de Gundam"
-      },
-      {
         "name": "Calle Kappabashi (utensilios de cocina)",
         "coords": [35.71306, 139.7885],
         "hours": "Tiendas ~9:00–17:00",
-        "about": "Calle de ~800 m con más de 100 tiendas de cocina: cuchillos, vajilla y las réplicas de comida de plástico"
+        "about": "Calle de ~800 m con más de 100 tiendas de cocina: cuchillos, vajilla y las réplicas de comida de plástico. Los cuchillos van SIEMPRE en la valija facturada, nunca en cabina"
       },
       {
         "name": "Calle Nakamise y templo Sensō-ji (iluminado de noche)",
@@ -3262,20 +3218,19 @@
         "about": "Las compras de último momento sin cargar bolsas todo el día: UNIQLO y la ABC-MART más grande de la zona (MEGA STAGE, zapatillas) en el mismo edificio, a 1 min de la estación de Akihabara"
       }
     ],
-    "budget": "$111",
+    "budget": "$101",
     "isTransit": false,
     "activitiesDay": [
       { "text": "Jardín Koishikawa Kōrakuen", "price": { "amount": 300, "currency": "JPY", "approx": true } },
       "Batear en Spo-Dori (Tokyo Dome City), desde las 10:00",
-      "Akihabara: Akizuki, Sengoku, Yodobashi y Suruga-ya",
-      { "text": "Arcades: GITADORA, Taiko no Tatsujin, disparos y cabinas Gundam", "price": { "amount": 1500, "currency": "JPY", "approx": true } },
+      "Yodobashi Akiba y Kitamura Camera (usados)",
       "Reloj Citizen y figuras grandes, si todavía las querés",
-      "Calle Kappabashi"
+      "Calle Kappabashi: cuchillos (antes de las 17:00)"
     ],
     "activitiesNight": ["Sensō-ji iluminado", "UNIQLO y ABC-MART (zapatillas) en Yodobashi Akiba, hasta las 22:00"],
-    "morning": { "wake": "8:00", "leave": "8:40", "why": "Kōrakuen abre a las 9:00 y después Akihabara cuando abren las tiendas" },
+    "morning": { "wake": "8:00", "leave": "8:40", "why": "Kōrakuen abre a las 9:00, y Kappabashi cierra ~17:00" },
     "keepOrder": true,
-    "keepOrderReason": "Kōrakuen abre a las 9:00, Akihabara de día, Asakusa a la tarde y las compras en Yodobashi Akiba de noche"
+    "keepOrderReason": "Kōrakuen abre a las 9:00, Kappabashi antes de que cierre (~17:00), Asakusa a la tarde y las compras en Yodobashi Akiba de noche"
   },
   {
     "date": "2026-12-05",
